@@ -6,7 +6,7 @@ An open-source Blender toolkit for generating architectural details, connected u
 
 The starter assets are designed primarily for stylized and low-poly environments. DetailKit also supports custom models that match the style of your project.
 
-[![DetailKit cover featuring generated details in the Japanese Alley demo](media/cover.jpg)](media/SHOWCASE.md)
+[![DetailKit cover showing a narrow Japanese service alley with mounted AC units, ducts, and cables](media/cover.jpg)](media/SHOWCASE.md)
 
 [**Download DetailKit 1.0.0 for Blender**](https://github.com/LucasQ520/DetailKit/releases/download/v1.0.0/detailkit-1.0.0.zip) · [Release notes and checksums](https://github.com/LucasQ520/DetailKit/releases/tag/v1.0.0)
 
