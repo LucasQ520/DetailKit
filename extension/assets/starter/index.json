@@ -1,0 +1,2739 @@
+{
+  "version": 1,
+  "assets": [
+    {
+      "id": "detailkit.prop.shipping-carton",
+      "name": "Shipping Carton",
+      "description": "Sealed corrugated box with a shipping label.",
+      "type": "MESH",
+      "category": "Storage and Packaging",
+      "tags": [
+        "box",
+        "cardboard",
+        "parcel"
+      ],
+      "dimensions": [
+        0.42,
+        0.34195,
+        0.303
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Shipping Carton",
+      "thumbnail": "thumbnails/shipping-carton.png",
+      "rules": {
+        "max_height": 1.25,
+        "surface": "GROUND"
+      },
+      "variants": []
+    },
+    {
+      "id": "detailkit.prop.mailer",
+      "name": "Flat Mailer",
+      "description": "Low-profile taped corrugated mailer.",
+      "type": "MESH",
+      "category": "Storage and Packaging",
+      "tags": [
+        "box",
+        "cardboard",
+        "parcel"
+      ],
+      "dimensions": [
+        0.29,
+        0.22195,
+        0.069
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Flat Mailer",
+      "thumbnail": "thumbnails/mailer.png",
+      "rules": {
+        "stackable": false,
+        "surface": "GROUND"
+      },
+      "variants": []
+    },
+    {
+      "id": "detailkit.prop.archive-box",
+      "name": "Archive Box",
+      "description": "File-storage carton with a removable-looking lid and pull tab.",
+      "type": "MESH",
+      "category": "Storage and Packaging",
+      "tags": [
+        "box",
+        "cardboard",
+        "office"
+      ],
+      "dimensions": [
+        0.42845,
+        0.35765,
+        0.26574
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Archive Box",
+      "thumbnail": "thumbnails/archive-box.png",
+      "rules": {
+        "stackable": false,
+        "surface": "GROUND"
+      },
+      "variants": []
+    },
+    {
+      "id": "detailkit.prop.produce-crate",
+      "name": "Slatted Produce Crate",
+      "description": "Open pine crate built from spaced slats and corner posts.",
+      "type": "MESH",
+      "category": "Storage and Packaging",
+      "tags": [
+        "wooden",
+        "crate",
+        "shelf"
+      ],
+      "dimensions": [
+        0.541,
+        0.36284,
+        0.27842
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Slatted Produce Crate",
+      "thumbnail": "thumbnails/produce-crate.png",
+      "rules": {
+        "stackable": false,
+        "surface": "GROUND"
+      },
+      "variants": []
+    },
+    {
+      "id": "detailkit.prop.freight-crate",
+      "name": "Braced Freight Crate",
+      "description": "Lidded shipping crate with diagonal bracing.",
+      "type": "MESH",
+      "category": "Storage and Packaging",
+      "tags": [
+        "wooden",
+        "crate",
+        "warehouse"
+      ],
+      "dimensions": [
+        0.672,
+        0.47602,
+        0.45492
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Braced Freight Crate",
+      "thumbnail": "thumbnails/freight-crate.png",
+      "rules": {
+        "max_height": 1.42,
+        "surface": "GROUND"
+      },
+      "variants": []
+    },
+    {
+      "id": "detailkit.prop.warehouse-pallet",
+      "name": "Warehouse Pallet",
+      "description": "Six-board timber pallet with fork openings and nail heads.",
+      "type": "MESH",
+      "category": "Storage and Packaging",
+      "tags": [
+        "wood",
+        "logistics",
+        "loading"
+      ],
+      "dimensions": [
+        1.2,
+        0.8,
+        0.1449
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Warehouse Pallet",
+      "thumbnail": "thumbnails/warehouse-pallet.png",
+      "rules": {
+        "max_height": 0.7,
+        "surface": "GROUND"
+      },
+      "variants": [
+        {
+          "name": "Half Footprint",
+          "datablock": "Half Pallet"
+        }
+      ]
+    },
+    {
+      "id": "detailkit.prop.half-pallet",
+      "name": "Half Pallet",
+      "description": "Compact loading pallet for service rooms and small deliveries.",
+      "type": "MESH",
+      "category": "Storage and Packaging",
+      "tags": [
+        "wood",
+        "logistics",
+        "loading"
+      ],
+      "dimensions": [
+        0.7,
+        0.515,
+        0.1129
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Half Pallet",
+      "thumbnail": "thumbnails/half-pallet.png",
+      "rules": {
+        "stackable": false,
+        "surface": "GROUND"
+      },
+      "variants": []
+    },
+    {
+      "id": "detailkit.prop.snap-lid-tote",
+      "name": "Snap-Lid Tote",
+      "description": "Ribbed resin bin with latches and a fitted lid.",
+      "type": "MESH",
+      "category": "Storage and Packaging",
+      "tags": [
+        "plastic",
+        "storage",
+        "bin"
+      ],
+      "dimensions": [
+        0.61655,
+        0.43244,
+        0.339
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Snap-Lid Tote",
+      "thumbnail": "thumbnails/snap-lid-tote.png",
+      "rules": {
+        "max_height": 1.1,
+        "surface": "GROUND"
+      },
+      "variants": [
+        {
+          "name": "Olive",
+          "materials": {
+            "0": "DK Starter · Olive polymer"
+          }
+        },
+        {
+          "name": "Blue",
+          "materials": {
+            "0": "DK Starter · Workshop blue"
+          }
+        }
+      ]
+    },
+    {
+      "id": "detailkit.prop.market-crate",
+      "name": "Ventilated Market Crate",
+      "description": "Open plastic crate with molded sides and airflow gaps.",
+      "type": "MESH",
+      "category": "Storage and Packaging",
+      "tags": [
+        "plastic",
+        "storage",
+        "bin",
+        "produce"
+      ],
+      "dimensions": [
+        0.4389,
+        0.32395,
+        0.22088
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Ventilated Market Crate",
+      "thumbnail": "thumbnails/market-crate.png",
+      "rules": {
+        "stackable": false,
+        "surface": "GROUND"
+      },
+      "variants": [
+        {
+          "name": "Blue",
+          "materials": {
+            "0": "DK Starter · Workshop blue"
+          }
+        }
+      ]
+    },
+    {
+      "id": "detailkit.prop.wire-shelf-basket",
+      "name": "Wire Shelf Basket",
+      "description": "Open wire basket with rolled rim and hand grips.",
+      "type": "MESH",
+      "category": "Storage and Packaging",
+      "tags": [
+        "metal",
+        "storage",
+        "basket"
+      ],
+      "dimensions": [
+        0.3816,
+        0.2916,
+        0.18628
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Wire Shelf Basket",
+      "thumbnail": "thumbnails/wire-shelf-basket.png",
+      "rules": {
+        "stackable": false,
+        "surface": "GROUND"
+      },
+      "variants": []
+    },
+    {
+      "id": "detailkit.prop.small-lidded-bin",
+      "name": "Parts Storage Bin",
+      "description": "Small latched container for shelves and worktops.",
+      "type": "MESH",
+      "category": "Storage and Packaging",
+      "tags": [
+        "plastic",
+        "small",
+        "parts"
+      ],
+      "dimensions": [
+        0.26961,
+        0.20442,
+        0.156
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Parts Storage Bin",
+      "thumbnail": "thumbnails/small-lidded-bin.png",
+      "rules": {
+        "stackable": false,
+        "surface": "GROUND"
+      },
+      "variants": [
+        {
+          "name": "Rust red",
+          "materials": {
+            "0": "DK Starter · Oxide red"
+          }
+        }
+      ]
+    },
+    {
+      "id": "detailkit.prop.dinner-plate",
+      "name": "Porcelain Dinner Plate",
+      "description": "Footed ceramic plate with a thin blue rim.",
+      "type": "MESH",
+      "category": "Kitchen and Dining",
+      "tags": [
+        "ceramic",
+        "crockery",
+        "dishes"
+      ],
+      "dimensions": [
+        0.272,
+        0.272,
+        0.023
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Porcelain Dinner Plate",
+      "thumbnail": "thumbnails/dinner-plate.png",
+      "rules": {
+        "nest": 0.011,
+        "max_height": 0.18,
+        "surface": "GROUND"
+      },
+      "variants": []
+    },
+    {
+      "id": "detailkit.prop.side-saucer",
+      "name": "Stoneware Saucer",
+      "description": "Small dark saucer with a glazed rim.",
+      "type": "MESH",
+      "category": "Kitchen and Dining",
+      "tags": [
+        "ceramic",
+        "crockery",
+        "dishes"
+      ],
+      "dimensions": [
+        0.158,
+        0.158,
+        0.017
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Stoneware Saucer",
+      "thumbnail": "thumbnails/side-saucer.png",
+      "rules": {
+        "nest": 0.008,
+        "max_height": 0.13,
+        "surface": "GROUND"
+      },
+      "variants": []
+    },
+    {
+      "id": "detailkit.prop.cereal-bowl",
+      "name": "Stoneware Cereal Bowl",
+      "description": "Open glazed bowl with a stepped exterior and foot.",
+      "type": "MESH",
+      "category": "Kitchen and Dining",
+      "tags": [
+        "ceramic",
+        "crockery",
+        "dishes"
+      ],
+      "dimensions": [
+        0.1586,
+        0.1586,
+        0.061
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Stoneware Cereal Bowl",
+      "thumbnail": "thumbnails/cereal-bowl.png",
+      "rules": {
+        "nest": 0.031,
+        "max_height": 0.29,
+        "surface": "GROUND"
+      },
+      "variants": [
+        {
+          "name": "Honey",
+          "materials": {
+            "0": "DK Starter · Honey stoneware"
+          }
+        },
+        {
+          "name": "Charcoal",
+          "materials": {
+            "0": "DK Starter · Charcoal glaze"
+          }
+        }
+      ]
+    },
+    {
+      "id": "detailkit.prop.ramekin",
+      "name": "Fluted Ramekin",
+      "description": "Individual baking cup with a fluted exterior.",
+      "type": "MESH",
+      "category": "Kitchen and Dining",
+      "tags": [
+        "ceramic",
+        "baking",
+        "bowl"
+      ],
+      "dimensions": [
+        0.10248,
+        0.10248,
+        0.042
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Fluted Ramekin",
+      "thumbnail": "thumbnails/ramekin.png",
+      "rules": {
+        "nest": 0.017,
+        "max_height": 0.18,
+        "surface": "GROUND"
+      },
+      "variants": []
+    },
+    {
+      "id": "detailkit.prop.coffee-mug",
+      "name": "Coffee Mug",
+      "description": "Glazed ceramic cup with a loop handle.",
+      "type": "MESH",
+      "category": "Kitchen and Dining",
+      "tags": [
+        "ceramic",
+        "cup",
+        "coffee",
+        "crockery"
+      ],
+      "dimensions": [
+        0.11096,
+        0.08364,
+        0.083
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Coffee Mug",
+      "thumbnail": "thumbnails/coffee-mug.png",
+      "rules": {
+        "stackable": false,
+        "surface": "GROUND"
+      },
+      "variants": [
+        {
+          "name": "Ivory",
+          "materials": {
+            "0": "DK Starter · Ivory glaze"
+          }
+        },
+        {
+          "name": "Honey",
+          "materials": {
+            "0": "DK Starter · Honey stoneware"
+          }
+        }
+      ]
+    },
+    {
+      "id": "detailkit.prop.oil-bottle",
+      "name": "Olive Oil Bottle",
+      "description": "Amber glass bottle with an original paper label and ribbed cap.",
+      "type": "MESH",
+      "category": "Kitchen and Dining",
+      "tags": [
+        "glass",
+        "container",
+        "condiment"
+      ],
+      "dimensions": [
+        0.07816,
+        0.07971,
+        0.23859
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Olive Oil Bottle",
+      "thumbnail": "thumbnails/oil-bottle.png",
+      "rules": {
+        "stackable": false,
+        "align": false,
+        "surface": "GROUND"
+      },
+      "variants": []
+    },
+    {
+      "id": "detailkit.prop.mustard-bottle",
+      "name": "Mustard Squeeze Bottle",
+      "description": "Oval condiment bottle with an original label.",
+      "type": "MESH",
+      "category": "Kitchen and Dining",
+      "tags": [
+        "plastic",
+        "container",
+        "condiment"
+      ],
+      "dimensions": [
+        0.07615,
+        0.06247,
+        0.16742
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Mustard Squeeze Bottle",
+      "thumbnail": "thumbnails/mustard-bottle.png",
+      "rules": {
+        "stackable": false,
+        "align": false,
+        "surface": "GROUND"
+      },
+      "variants": []
+    },
+    {
+      "id": "detailkit.prop.spice-jar",
+      "name": "Spice Jar",
+      "description": "Glass spice container with a ribbed lid.",
+      "type": "MESH",
+      "category": "Kitchen and Dining",
+      "tags": [
+        "glass",
+        "container",
+        "condiment"
+      ],
+      "dimensions": [
+        0.0521,
+        0.05365,
+        0.09724
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Spice Jar",
+      "thumbnail": "thumbnails/spice-jar.png",
+      "rules": {
+        "stackable": false,
+        "align": false,
+        "surface": "GROUND"
+      },
+      "variants": []
+    },
+    {
+      "id": "detailkit.prop.food-box",
+      "name": "Lunch Storage Box",
+      "description": "Sealed plastic food-storage container with side catches.",
+      "type": "MESH",
+      "category": "Kitchen and Dining",
+      "tags": [
+        "plastic",
+        "lid",
+        "food",
+        "organization"
+      ],
+      "dimensions": [
+        0.269,
+        0.183,
+        0.091
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Lunch Storage Box",
+      "thumbnail": "thumbnails/food-box.png",
+      "rules": {
+        "max_height": 0.4,
+        "surface": "GROUND"
+      },
+      "variants": []
+    },
+    {
+      "id": "detailkit.prop.stockpot",
+      "name": "Stainless Stockpot",
+      "description": "Lidded metal cooking pot with insulated side grips.",
+      "type": "MESH",
+      "category": "Kitchen and Dining",
+      "tags": [
+        "metal",
+        "cookware",
+        "pot"
+      ],
+      "dimensions": [
+        0.3716,
+        0.25792,
+        0.205
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Stainless Stockpot",
+      "thumbnail": "thumbnails/stockpot.png",
+      "rules": {
+        "stackable": false,
+        "surface": "GROUND"
+      },
+      "variants": []
+    },
+    {
+      "id": "detailkit.prop.soup-ladle",
+      "name": "Soup Ladle",
+      "description": "Steel ladle with an insulated handle.",
+      "type": "MESH",
+      "category": "Kitchen and Dining",
+      "tags": [
+        "metal",
+        "kitchen",
+        "utensil",
+        "tool"
+      ],
+      "dimensions": [
+        0.09348,
+        0.31124,
+        0.0575
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Soup Ladle",
+      "thumbnail": "thumbnails/soup-ladle.png",
+      "rules": {
+        "stackable": false,
+        "surface": "GROUND"
+      },
+      "variants": []
+    },
+    {
+      "id": "detailkit.prop.balloon-whisk",
+      "name": "Balloon Whisk",
+      "description": "Wire whisk with separate ferrule and handle.",
+      "type": "MESH",
+      "category": "Kitchen and Dining",
+      "tags": [
+        "metal",
+        "kitchen",
+        "utensil",
+        "tool"
+      ],
+      "dimensions": [
+        0.06482,
+        0.257,
+        0.04988
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Balloon Whisk",
+      "thumbnail": "thumbnails/balloon-whisk.png",
+      "rules": {
+        "stackable": false,
+        "surface": "GROUND"
+      },
+      "variants": []
+    },
+    {
+      "id": "detailkit.prop.cutting-board",
+      "name": "Marked Cutting Board",
+      "description": "Wood board with a shallow perimeter channel and knife wear.",
+      "type": "MESH",
+      "category": "Kitchen and Dining",
+      "tags": [
+        "wood",
+        "chopping",
+        "kitchen",
+        "utensil"
+      ],
+      "dimensions": [
+        0.32,
+        0.21,
+        0.02423
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Marked Cutting Board",
+      "thumbnail": "thumbnails/cutting-board.png",
+      "rules": {
+        "stackable": false,
+        "surface": "GROUND"
+      },
+      "variants": []
+    },
+    {
+      "id": "detailkit.prop.tied-refuse",
+      "name": "Tied Refuse Bag",
+      "description": "Filled refuse sack with gathered film and tied neck.",
+      "type": "MESH",
+      "category": "Urban and Street",
+      "tags": [
+        "garbage",
+        "trash",
+        "plastic",
+        "waste"
+      ],
+      "dimensions": [
+        0.45645,
+        0.39564,
+        0.51261
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Tied Refuse Bag",
+      "thumbnail": "thumbnails/tied-refuse.png",
+      "rules": {
+        "stackable": false,
+        "scale_min": 0.89,
+        "scale_max": 1.12,
+        "surface": "GROUND"
+      },
+      "variants": [
+        {
+          "name": "Slumped",
+          "datablock": "Slumped Refuse Bag"
+        }
+      ]
+    },
+    {
+      "id": "detailkit.prop.slumped-refuse",
+      "name": "Slumped Refuse Bag",
+      "description": "Low, irregular refuse sack for curb piles.",
+      "type": "MESH",
+      "category": "Urban and Street",
+      "tags": [
+        "garbage",
+        "trash",
+        "plastic",
+        "waste"
+      ],
+      "dimensions": [
+        0.52538,
+        0.45521,
+        0.35563
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Slumped Refuse Bag",
+      "thumbnail": "thumbnails/slumped-refuse.png",
+      "rules": {
+        "stackable": false,
+        "scale_min": 0.89,
+        "scale_max": 1.14,
+        "cluster": true,
+        "surface": "GROUND"
+      },
+      "variants": []
+    },
+    {
+      "id": "detailkit.prop.street-litter-bin",
+      "name": "Street Litter Bin",
+      "description": "Ribbed public litter bin with a domed lid and grips.",
+      "type": "MESH",
+      "category": "Urban and Street",
+      "tags": [
+        "trash",
+        "can",
+        "garbage",
+        "public"
+      ],
+      "dimensions": [
+        0.638,
+        0.60224,
+        0.828
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Street Litter Bin",
+      "thumbnail": "thumbnails/street-litter-bin.png",
+      "rules": {
+        "stackable": false,
+        "surface": "GROUND"
+      },
+      "variants": []
+    },
+    {
+      "id": "detailkit.prop.galvanized-trash-can",
+      "name": "Galvanized Trash Can",
+      "description": "Metal trash can with side handles and corrugated body.",
+      "type": "MESH",
+      "category": "Urban and Street",
+      "tags": [
+        "trash",
+        "can",
+        "garbage",
+        "metal"
+      ],
+      "dimensions": [
+        0.552,
+        0.5128,
+        0.698
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Galvanized Trash Can",
+      "thumbnail": "thumbnails/galvanized-trash-can.png",
+      "rules": {
+        "stackable": false,
+        "surface": "GROUND"
+      },
+      "variants": []
+    },
+    {
+      "id": "detailkit.prop.wheelie-bin",
+      "name": "Wheelie Bin",
+      "description": "Wheeled curbside container with hinged-looking lid and handle.",
+      "type": "MESH",
+      "category": "Urban and Street",
+      "tags": [
+        "trash",
+        "can",
+        "garbage",
+        "recycling"
+      ],
+      "dimensions": [
+        0.59964,
+        0.71044,
+        0.9525
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Wheelie Bin",
+      "thumbnail": "thumbnails/wheelie-bin.png",
+      "rules": {
+        "stackable": false,
+        "surface": "GROUND"
+      },
+      "variants": []
+    },
+    {
+      "id": "detailkit.prop.traffic-cone",
+      "name": "Traffic Cone",
+      "description": "Flexible safety cone with reflective bands and a weighted base.",
+      "type": "MESH",
+      "category": "Urban and Street",
+      "tags": [
+        "road",
+        "safety",
+        "marker"
+      ],
+      "dimensions": [
+        0.41,
+        0.41,
+        0.5415
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Traffic Cone",
+      "thumbnail": "thumbnails/traffic-cone.png",
+      "rules": {
+        "stackable": false,
+        "surface": "GROUND"
+      },
+      "variants": []
+    },
+    {
+      "id": "detailkit.prop.roadwork-barrier",
+      "name": "Roadwork Barrier",
+      "description": "Low portable roadside barricade with reflective strips.",
+      "type": "MESH",
+      "category": "Urban and Street",
+      "tags": [
+        "road",
+        "safety",
+        "construction"
+      ],
+      "dimensions": [
+        1.0,
+        0.42,
+        0.72
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Roadwork Barrier",
+      "thumbnail": "thumbnails/roadwork-barrier.png",
+      "rules": {
+        "stackable": false,
+        "surface": "GROUND"
+      },
+      "variants": []
+    },
+    {
+      "id": "detailkit.prop.city-bicycle",
+      "name": "City Bicycle",
+      "description": "Step-over bicycle with spoked wheels, pedals and handlebars.",
+      "type": "MESH",
+      "category": "Urban and Street",
+      "tags": [
+        "bicycle",
+        "bike",
+        "transport"
+      ],
+      "dimensions": [
+        1.80407,
+        0.52251,
+        1.00087
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "City Bicycle",
+      "thumbnail": "thumbnails/city-bicycle.png",
+      "rules": {
+        "stackable": false,
+        "spacing": 0.18,
+        "modes": [
+          "SURFACE",
+          "PATH",
+          "FILL"
+        ],
+        "surface": "GROUND"
+      },
+      "variants": []
+    },
+    {
+      "id": "detailkit.prop.street-planter",
+      "name": "Ribbed Street Planter",
+      "description": "Open terracotta-colored planter for street edges.",
+      "type": "MESH",
+      "category": "Urban and Street",
+      "tags": [
+        "plant",
+        "pot",
+        "container",
+        "pavement"
+      ],
+      "dimensions": [
+        0.5024,
+        0.5024,
+        0.43
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Ribbed Street Planter",
+      "thumbnail": "thumbnails/street-planter.png",
+      "rules": {
+        "stackable": false,
+        "surface": "GROUND"
+      },
+      "variants": []
+    },
+    {
+      "id": "detailkit.prop.glass-soda-bottle",
+      "name": "Discarded Soda Bottle",
+      "description": "Small green bottle with crown cap and plain vintage label.",
+      "type": "MESH",
+      "category": "Urban and Street",
+      "tags": [
+        "glass",
+        "litter",
+        "recyclable"
+      ],
+      "dimensions": [
+        0.05611,
+        0.05766,
+        0.19348
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Discarded Soda Bottle",
+      "thumbnail": "thumbnails/glass-soda-bottle.png",
+      "rules": {
+        "stackable": false,
+        "modes": [
+          "SURFACE",
+          "PATH",
+          "BRUSH",
+          "FILL"
+        ],
+        "surface": "GROUND"
+      },
+      "variants": []
+    },
+    {
+      "id": "detailkit.prop.steel-drum",
+      "name": "Painted Steel Drum",
+      "description": "Industrial drum with rolled hoops, lid bung and inventory label.",
+      "type": "MESH",
+      "category": "Industrial",
+      "tags": [
+        "barrel",
+        "painted",
+        "steel",
+        "warehouse"
+      ],
+      "dimensions": [
+        0.596,
+        0.596,
+        0.8695
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Painted Steel Drum",
+      "thumbnail": "thumbnails/steel-drum.png",
+      "rules": {
+        "max_height": 1.8,
+        "surface": "GROUND"
+      },
+      "variants": [
+        {
+          "name": "Oxide red",
+          "materials": {
+            "0": "DK Starter · Oxide red"
+          }
+        },
+        {
+          "name": "Olive",
+          "materials": {
+            "0": "DK Starter · Olive polymer"
+          }
+        }
+      ]
+    },
+    {
+      "id": "detailkit.prop.steel-keg",
+      "name": "Stainless Keg",
+      "description": "Short steel process container with raised rings and threaded bung.",
+      "type": "MESH",
+      "category": "Industrial",
+      "tags": [
+        "barrel",
+        "stainless",
+        "metal",
+        "container"
+      ],
+      "dimensions": [
+        0.43948,
+        0.43948,
+        0.5995
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Stainless Keg",
+      "thumbnail": "thumbnails/steel-keg.png",
+      "rules": {
+        "max_height": 1.2,
+        "surface": "GROUND"
+      },
+      "variants": []
+    },
+    {
+      "id": "detailkit.prop.service-pail",
+      "name": "Galvanized Service Pail",
+      "description": "Lidded service pail with rolled bands.",
+      "type": "MESH",
+      "category": "Industrial",
+      "tags": [
+        "bucket",
+        "metal",
+        "utility",
+        "container"
+      ],
+      "dimensions": [
+        0.30225,
+        0.30225,
+        0.2895
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Galvanized Service Pail",
+      "thumbnail": "thumbnails/service-pail.png",
+      "rules": {
+        "stackable": false,
+        "surface": "GROUND"
+      },
+      "variants": []
+    },
+    {
+      "id": "detailkit.prop.gas-cylinder",
+      "name": "Tall Gas Cylinder",
+      "description": "Rounded shoulder, brass valve and reinforced foot ring.",
+      "type": "MESH",
+      "category": "Industrial",
+      "tags": [
+        "pressure",
+        "metal",
+        "industrial",
+        "gas"
+      ],
+      "dimensions": [
+        0.23,
+        0.23195,
+        0.918
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Tall Gas Cylinder",
+      "thumbnail": "thumbnails/gas-cylinder.png",
+      "rules": {
+        "stackable": false,
+        "align": false,
+        "surface": "GROUND"
+      },
+      "variants": []
+    },
+    {
+      "id": "detailkit.prop.portable-gas-bottle",
+      "name": "Portable Gas Bottle",
+      "description": "Compact utility cylinder with valve and foot ring.",
+      "type": "MESH",
+      "category": "Industrial",
+      "tags": [
+        "pressure",
+        "metal",
+        "industrial",
+        "gas"
+      ],
+      "dimensions": [
+        0.326,
+        0.32795,
+        0.558
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Portable Gas Bottle",
+      "thumbnail": "thumbnails/portable-gas-bottle.png",
+      "rules": {
+        "stackable": false,
+        "align": false,
+        "surface": "GROUND"
+      },
+      "variants": []
+    },
+    {
+      "id": "detailkit.prop.workshop-cartridge",
+      "name": "Workshop Gas Cartridge",
+      "description": "Compact metal pressure cartridge with brass fitting.",
+      "type": "MESH",
+      "category": "Industrial",
+      "tags": [
+        "pressure",
+        "metal",
+        "soldering"
+      ],
+      "dimensions": [
+        0.086,
+        0.08795,
+        0.283
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Workshop Gas Cartridge",
+      "thumbnail": "thumbnails/workshop-cartridge.png",
+      "rules": {
+        "stackable": false,
+        "align": false,
+        "surface": "GROUND"
+      },
+      "variants": []
+    },
+    {
+      "id": "detailkit.prop.red-toolbox",
+      "name": "Steel Toolbox",
+      "description": "Painted carry box with capped handle and dual catches.",
+      "type": "MESH",
+      "category": "Industrial",
+      "tags": [
+        "tool",
+        "storage",
+        "metal",
+        "workshop"
+      ],
+      "dimensions": [
+        0.4998,
+        0.27,
+        0.28327
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Steel Toolbox",
+      "thumbnail": "thumbnails/red-toolbox.png",
+      "rules": {
+        "stackable": false,
+        "surface": "GROUND"
+      },
+      "variants": [
+        {
+          "name": "Blue",
+          "materials": {
+            "0": "DK Starter · Workshop blue"
+          }
+        }
+      ]
+    },
+    {
+      "id": "detailkit.prop.equipment-case",
+      "name": "Hard Equipment Case",
+      "description": "Ribbed hard-shell case with latches and metal fittings.",
+      "type": "MESH",
+      "category": "Industrial",
+      "tags": [
+        "tool",
+        "equipment",
+        "protective",
+        "case"
+      ],
+      "dimensions": [
+        0.5202,
+        0.38325,
+        0.20295
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Hard Equipment Case",
+      "thumbnail": "thumbnails/equipment-case.png",
+      "rules": {
+        "stackable": false,
+        "surface": "GROUND"
+      },
+      "variants": []
+    },
+    {
+      "id": "detailkit.prop.cable-reel",
+      "name": "Workshop Cable Reel",
+      "description": "Timber reel wrapped in thick black cable.",
+      "type": "MESH",
+      "category": "Industrial",
+      "tags": [
+        "tool",
+        "wire",
+        "spool",
+        "workshop"
+      ],
+      "dimensions": [
+        0.334,
+        0.334,
+        0.207
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Workshop Cable Reel",
+      "thumbnail": "thumbnails/cable-reel.png",
+      "rules": {
+        "stackable": false,
+        "surface": "GROUND"
+      },
+      "variants": []
+    },
+    {
+      "id": "detailkit.prop.combination-spanner",
+      "name": "Combination Spanner",
+      "description": "Forged combination spanner with ring and open jaws.",
+      "type": "MESH",
+      "category": "Industrial",
+      "tags": [
+        "tool",
+        "wrench",
+        "metal",
+        "workshop"
+      ],
+      "dimensions": [
+        0.0627,
+        0.302,
+        0.019
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Combination Spanner",
+      "thumbnail": "thumbnails/combination-spanner.png",
+      "rules": {
+        "stackable": false,
+        "surface": "GROUND"
+      },
+      "variants": []
+    },
+    {
+      "id": "detailkit.prop.oil-can",
+      "name": "Bench Oil Can",
+      "description": "Painted workshop oiler with curved brass spout.",
+      "type": "MESH",
+      "category": "Industrial",
+      "tags": [
+        "tool",
+        "lubrication",
+        "workshop"
+      ],
+      "dimensions": [
+        0.31445,
+        0.176,
+        0.2974
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Bench Oil Can",
+      "thumbnail": "thumbnails/oil-can.png",
+      "rules": {
+        "stackable": false,
+        "surface": "GROUND"
+      },
+      "variants": []
+    },
+    {
+      "id": "detailkit.prop.first-aid-case",
+      "name": "First Aid Case",
+      "description": "Compact hard case with an original red latch marking.",
+      "type": "MESH",
+      "category": "Industrial",
+      "tags": [
+        "emergency",
+        "tool",
+        "storage",
+        "case"
+      ],
+      "dimensions": [
+        0.3162,
+        0.22745,
+        0.14089
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "First Aid Case",
+      "thumbnail": "thumbnails/first-aid-case.png",
+      "rules": {
+        "stackable": false,
+        "surface": "GROUND"
+      },
+      "variants": []
+    },
+    {
+      "id": "detailkit.prop.cloth-hardback",
+      "name": "Clothbound Hardback",
+      "description": "Hardcover volume with cloth boards, page block and gilt lines.",
+      "type": "MESH",
+      "category": "Residential",
+      "tags": [
+        "book",
+        "shelf",
+        "paper"
+      ],
+      "dimensions": [
+        0.1745,
+        0.242,
+        0.032
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Clothbound Hardback",
+      "thumbnail": "thumbnails/cloth-hardback.png",
+      "rules": {
+        "max_height": 0.31,
+        "surface": "GROUND"
+      },
+      "variants": [
+        {
+          "name": "Oxblood",
+          "materials": {
+            "1": "DK Starter · Oxide red"
+          }
+        },
+        {
+          "name": "Pocket Edition",
+          "datablock": "Pocket Hardback"
+        }
+      ]
+    },
+    {
+      "id": "detailkit.prop.pocket-hardback",
+      "name": "Pocket Hardback",
+      "description": "Thick pocket volume with contrasting page edges.",
+      "type": "MESH",
+      "category": "Residential",
+      "tags": [
+        "book",
+        "shelf",
+        "paper"
+      ],
+      "dimensions": [
+        0.13338,
+        0.199,
+        0.041
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Pocket Hardback",
+      "thumbnail": "thumbnails/pocket-hardback.png",
+      "rules": {
+        "max_height": 0.31,
+        "surface": "GROUND"
+      },
+      "variants": []
+    },
+    {
+      "id": "detailkit.prop.open-notebook",
+      "name": "Open Notebook",
+      "description": "Open notes with an off-white ruled spread.",
+      "type": "MESH",
+      "category": "Residential",
+      "tags": [
+        "book",
+        "desk",
+        "paper"
+      ],
+      "dimensions": [
+        0.31291,
+        0.218,
+        0.03884
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Open Notebook",
+      "thumbnail": "thumbnails/open-notebook.png",
+      "rules": {
+        "stackable": false,
+        "surface": "GROUND"
+      },
+      "variants": []
+    },
+    {
+      "id": "detailkit.prop.large-ledger",
+      "name": "Large Ledger",
+      "description": "Thick oversized ledger with a dark cover.",
+      "type": "MESH",
+      "category": "Residential",
+      "tags": [
+        "book",
+        "shelf",
+        "paper"
+      ],
+      "dimensions": [
+        0.2076,
+        0.295,
+        0.054
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Large Ledger",
+      "thumbnail": "thumbnails/large-ledger.png",
+      "rules": {
+        "max_height": 0.35,
+        "surface": "GROUND"
+      },
+      "variants": []
+    },
+    {
+      "id": "detailkit.prop.canvas-shoe",
+      "name": "Canvas Shoe",
+      "description": "Worn-looking fabric shoe with lace loops and raised outsole.",
+      "type": "MESH",
+      "category": "Residential",
+      "tags": [
+        "footwear",
+        "shoe",
+        "textiles"
+      ],
+      "dimensions": [
+        0.088,
+        0.27148,
+        0.11075
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Canvas Shoe",
+      "thumbnail": "thumbnails/canvas-shoe.png",
+      "rules": {
+        "stackable": false,
+        "surface": "GROUND"
+      },
+      "variants": []
+    },
+    {
+      "id": "detailkit.prop.work-boot",
+      "name": "Work Boot",
+      "description": "Ankle-height leather work boot with a thick sole.",
+      "type": "MESH",
+      "category": "Residential",
+      "tags": [
+        "footwear",
+        "shoe",
+        "boot"
+      ],
+      "dimensions": [
+        0.09768,
+        0.29784,
+        0.16675
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Work Boot",
+      "thumbnail": "thumbnails/work-boot.png",
+      "rules": {
+        "stackable": false,
+        "surface": "GROUND"
+      },
+      "variants": []
+    },
+    {
+      "id": "detailkit.prop.closed-umbrella",
+      "name": "Closed Umbrella",
+      "description": "Folded canopy with a keeper and curved handle.",
+      "type": "MESH",
+      "category": "Residential",
+      "tags": [
+        "rain",
+        "street",
+        "folded"
+      ],
+      "dimensions": [
+        0.13721,
+        0.09734,
+        0.7066
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Closed Umbrella",
+      "thumbnail": "thumbnails/closed-umbrella.png",
+      "rules": {
+        "stackable": false,
+        "align": false,
+        "surface": "GROUND"
+      },
+      "variants": []
+    },
+    {
+      "id": "detailkit.prop.reed-basket",
+      "name": "Reed Storage Basket",
+      "description": "Woven-style basket with paired hand grips and modeled ribs.",
+      "type": "MESH",
+      "category": "Residential",
+      "tags": [
+        "woven",
+        "household",
+        "storage"
+      ],
+      "dimensions": [
+        0.3704,
+        0.2724,
+        0.24618
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Reed Storage Basket",
+      "thumbnail": "thumbnails/reed-basket.png",
+      "rules": {
+        "stackable": false,
+        "surface": "GROUND"
+      },
+      "variants": []
+    },
+    {
+      "id": "detailkit.prop.lined-laundry-basket",
+      "name": "Lined Laundry Basket",
+      "description": "Tall wicker-style laundry basket with canvas liner.",
+      "type": "MESH",
+      "category": "Residential",
+      "tags": [
+        "woven",
+        "household",
+        "storage"
+      ],
+      "dimensions": [
+        0.4924,
+        0.4024,
+        0.37797
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Lined Laundry Basket",
+      "thumbnail": "thumbnails/lined-laundry-basket.png",
+      "rules": {
+        "stackable": false,
+        "surface": "GROUND"
+      },
+      "variants": []
+    },
+    {
+      "id": "detailkit.prop.household-jar",
+      "name": "Household Jar",
+      "description": "Small capped storage jar with an unbranded label.",
+      "type": "MESH",
+      "category": "Residential",
+      "tags": [
+        "glass",
+        "household",
+        "storage"
+      ],
+      "dimensions": [
+        0.08284,
+        0.08371,
+        0.08722
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Household Jar",
+      "thumbnail": "thumbnails/household-jar.png",
+      "rules": {
+        "stackable": false,
+        "surface": "GROUND"
+      },
+      "variants": []
+    },
+    {
+      "id": "detailkit.prop.spray-cleaner",
+      "name": "Trigger Spray Cleaner",
+      "description": "Polymer cleaning bottle with an angled spray trigger.",
+      "type": "MESH",
+      "category": "Residential",
+      "tags": [
+        "plastic",
+        "spray",
+        "household"
+      ],
+      "dimensions": [
+        0.0982,
+        0.10137,
+        0.23967
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Trigger Spray Cleaner",
+      "thumbnail": "thumbnails/spray-cleaner.png",
+      "rules": {
+        "stackable": false,
+        "align": false,
+        "surface": "GROUND"
+      },
+      "variants": []
+    },
+    {
+      "id": "detailkit.prop.entryway-tray",
+      "name": "Entryway Catchall",
+      "description": "Timber tray with separate lips and metal handle loops.",
+      "type": "MESH",
+      "category": "Residential",
+      "tags": [
+        "wood",
+        "desk",
+        "household"
+      ],
+      "dimensions": [
+        0.48,
+        0.281,
+        0.074
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Entryway Catchall",
+      "thumbnail": "thumbnails/entryway-tray.png",
+      "rules": {
+        "stackable": false,
+        "surface": "GROUND"
+      },
+      "variants": []
+    },
+    {
+      "id": "detailkit.prop.table-clock",
+      "name": "Table Clock",
+      "description": "Round analog clock in a timber casing with individually modeled ticks.",
+      "type": "MESH",
+      "category": "Residential",
+      "tags": [
+        "wood",
+        "desk",
+        "household"
+      ],
+      "dimensions": [
+        0.222,
+        0.07262,
+        0.228
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Table Clock",
+      "thumbnail": "thumbnails/table-clock.png",
+      "rules": {
+        "stackable": false,
+        "surface": "GROUND"
+      },
+      "variants": []
+    },
+    {
+      "id": "detailkit.prop.cleaning-brush",
+      "name": "Hand Cleaning Brush",
+      "description": "Rounded timber handle with grouped bristle tufts.",
+      "type": "MESH",
+      "category": "Residential",
+      "tags": [
+        "wood",
+        "cleaning",
+        "household"
+      ],
+      "dimensions": [
+        0.265,
+        0.049,
+        0.05769
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Hand Cleaning Brush",
+      "thumbnail": "thumbnails/cleaning-brush.png",
+      "rules": {
+        "stackable": false,
+        "surface": "GROUND"
+      },
+      "variants": []
+    },
+    {
+      "id": "detailkit.prop.crumpled-paper",
+      "name": "Crumpled Paper",
+      "description": "Irregular folded fragment of unprinted paper.",
+      "type": "MESH",
+      "category": "Small Clutter",
+      "tags": [
+        "trash",
+        "paper",
+        "floor",
+        "discarded"
+      ],
+      "dimensions": [
+        0.15752,
+        0.12327,
+        0.07548
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Crumpled Paper",
+      "thumbnail": "thumbnails/crumpled-paper.png",
+      "rules": {
+        "stackable": false,
+        "cluster": true,
+        "surface": "GROUND"
+      },
+      "variants": []
+    },
+    {
+      "id": "detailkit.prop.paper-cup",
+      "name": "Discarded Paper Cup",
+      "description": "Dented thin cup on its side.",
+      "type": "MESH",
+      "category": "Small Clutter",
+      "tags": [
+        "trash",
+        "paper",
+        "floor",
+        "discarded"
+      ],
+      "dimensions": [
+        0.11512,
+        0.13939,
+        0.13732
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Discarded Paper Cup",
+      "thumbnail": "thumbnails/paper-cup.png",
+      "rules": {
+        "stackable": false,
+        "cluster": true,
+        "surface": "GROUND"
+      },
+      "variants": []
+    },
+    {
+      "id": "detailkit.prop.folded-wrapper",
+      "name": "Folded Food Wrapper",
+      "description": "Soft-sided crushed paper wrapper.",
+      "type": "MESH",
+      "category": "Small Clutter",
+      "tags": [
+        "trash",
+        "cardboard",
+        "floor",
+        "discarded"
+      ],
+      "dimensions": [
+        0.18229,
+        0.09,
+        0.02412
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Folded Food Wrapper",
+      "thumbnail": "thumbnails/folded-wrapper.png",
+      "rules": {
+        "stackable": false,
+        "cluster": true,
+        "surface": "GROUND"
+      },
+      "variants": []
+    },
+    {
+      "id": "detailkit.prop.flattened-sack",
+      "name": "Flattened Kraft Sack",
+      "description": "Larger folded packaging offcut.",
+      "type": "MESH",
+      "category": "Small Clutter",
+      "tags": [
+        "trash",
+        "cardboard",
+        "floor",
+        "discarded"
+      ],
+      "dimensions": [
+        0.33754,
+        0.22393,
+        0.11645
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Flattened Kraft Sack",
+      "thumbnail": "thumbnails/flattened-sack.png",
+      "rules": {
+        "stackable": false,
+        "cluster": true,
+        "surface": "GROUND"
+      },
+      "variants": []
+    },
+    {
+      "id": "detailkit.prop.maple-leaf",
+      "name": "Dry Maple Leaf",
+      "description": "Copper-ochre cut leaf with a midrib and curved surface.",
+      "type": "MESH",
+      "category": "Small Clutter",
+      "tags": [
+        "foliage",
+        "pavement",
+        "ground",
+        "autumn"
+      ],
+      "dimensions": [
+        0.124,
+        0.13822,
+        0.01608
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Dry Maple Leaf",
+      "thumbnail": "thumbnails/maple-leaf.png",
+      "rules": {
+        "stackable": false,
+        "cluster": true,
+        "rotation_axes": [
+          false,
+          false,
+          true
+        ],
+        "surface": "GROUND"
+      },
+      "variants": []
+    },
+    {
+      "id": "detailkit.prop.leaf-cluster",
+      "name": "Fallen Leaf Cluster",
+      "description": "Four small dry leaves on a common local ground plane.",
+      "type": "MESH",
+      "category": "Small Clutter",
+      "tags": [
+        "foliage",
+        "pavement",
+        "ground",
+        "autumn"
+      ],
+      "dimensions": [
+        0.23333,
+        0.19837,
+        0.02208
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Fallen Leaf Cluster",
+      "thumbnail": "thumbnails/leaf-cluster.png",
+      "rules": {
+        "stackable": false,
+        "cluster": true,
+        "surface": "GROUND"
+      },
+      "variants": []
+    },
+    {
+      "id": "detailkit.prop.soda-can",
+      "name": "Aluminum Soda Can",
+      "description": "Unbranded red can with top lip, pull ring and visible base.",
+      "type": "MESH",
+      "category": "Small Clutter",
+      "tags": [
+        "trash",
+        "metal",
+        "recyclable"
+      ],
+      "dimensions": [
+        0.066,
+        0.06777,
+        0.1293
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Aluminum Soda Can",
+      "thumbnail": "thumbnails/soda-can.png",
+      "rules": {
+        "stackable": false,
+        "surface": "GROUND"
+      },
+      "variants": []
+    },
+    {
+      "id": "detailkit.prop.crushed-can",
+      "name": "Crushed Aluminum Can",
+      "description": "Distorted sideways can with an enamel body and exposed end rims.",
+      "type": "MESH",
+      "category": "Small Clutter",
+      "tags": [
+        "trash",
+        "metal",
+        "recyclable",
+        "discarded"
+      ],
+      "dimensions": [
+        0.07742,
+        0.12945,
+        0.07654
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Crushed Aluminum Can",
+      "thumbnail": "thumbnails/crushed-can.png",
+      "rules": {
+        "stackable": false,
+        "cluster": true,
+        "surface": "GROUND"
+      },
+      "variants": []
+    },
+    {
+      "id": "detailkit.prop.granite-gravel",
+      "name": "Granite Gravel",
+      "description": "Cluster of irregular granite chips.",
+      "type": "MESH",
+      "category": "Small Clutter",
+      "tags": [
+        "stone",
+        "rock",
+        "pavement",
+        "ground"
+      ],
+      "dimensions": [
+        0.17643,
+        0.14437,
+        0.07979
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Granite Gravel",
+      "thumbnail": "thumbnails/granite-gravel.png",
+      "rules": {
+        "stackable": false,
+        "cluster": true,
+        "surface": "GROUND"
+      },
+      "variants": []
+    },
+    {
+      "id": "detailkit.prop.loose-cobble",
+      "name": "Loose Cobbles",
+      "description": "Rounded irregular stone for path edges.",
+      "type": "MESH",
+      "category": "Small Clutter",
+      "tags": [
+        "stone",
+        "rock",
+        "pavement",
+        "ground"
+      ],
+      "dimensions": [
+        0.24753,
+        0.17463,
+        0.12939
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Loose Cobbles",
+      "thumbnail": "thumbnails/loose-cobble.png",
+      "rules": {
+        "stackable": false,
+        "surface": "GROUND"
+      },
+      "variants": []
+    },
+    {
+      "id": "detailkit.prop.broken-brick",
+      "name": "Broken Brick",
+      "description": "Clay brick remnant with a rough exposed fracture.",
+      "type": "MESH",
+      "category": "Small Clutter",
+      "tags": [
+        "clay",
+        "masonry",
+        "demolition",
+        "rubble"
+      ],
+      "dimensions": [
+        0.195,
+        0.114,
+        0.071
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Broken Brick",
+      "thumbnail": "thumbnails/broken-brick.png",
+      "rules": {
+        "stackable": false,
+        "surface": "GROUND"
+      },
+      "variants": []
+    },
+    {
+      "id": "detailkit.prop.brick-chips",
+      "name": "Brick and Chips",
+      "description": "Broken clay remnant with surrounding small rubble.",
+      "type": "MESH",
+      "category": "Small Clutter",
+      "tags": [
+        "clay",
+        "masonry",
+        "demolition",
+        "rubble"
+      ],
+      "dimensions": [
+        0.26756,
+        0.22434,
+        0.07882
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Brick and Chips",
+      "thumbnail": "thumbnails/brick-chips.png",
+      "rules": {
+        "stackable": false,
+        "cluster": true,
+        "surface": "GROUND"
+      },
+      "variants": []
+    },
+    {
+      "id": "detailkit.prop.discarded-strapping",
+      "name": "Discarded Packing Strap",
+      "description": "Twisted blue-green band with a small seal.",
+      "type": "MESH",
+      "category": "Small Clutter",
+      "tags": [
+        "plastic",
+        "packaging",
+        "warehouse",
+        "floor"
+      ],
+      "dimensions": [
+        0.25916,
+        0.19521,
+        0.03292
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Discarded Packing Strap",
+      "thumbnail": "thumbnails/discarded-strapping.png",
+      "rules": {
+        "stackable": false,
+        "surface": "GROUND"
+      },
+      "variants": []
+    },
+    {
+      "id": "detailkit.group.packing-bench",
+      "name": "Packing Bench Set",
+      "description": "Grouped carton, closed tote, and mailer on a shared floor origin.",
+      "type": "GROUP",
+      "category": "Storage and Packaging",
+      "tags": [
+        "warehouse",
+        "carton",
+        "kit"
+      ],
+      "dimensions": [
+        1.1,
+        0.6,
+        0.34
+      ],
+      "author": "DetailKit contributors",
+      "source": "Original procedural geometry and materials",
+      "license": "CC0-1.0",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "Packing Bench Set",
+      "thumbnail": "thumbnails/packing-bench.png",
+      "rules": {
+        "stackable": false,
+        "surface": "GROUND",
+        "spacing": 0.1
+      },
+      "variants": []
+    },
+    {
+      "id": "detailkit.material.card",
+      "name": "Kraft board",
+      "type": "MATERIAL",
+      "category": "Materials",
+      "tags": [
+        "card",
+        "surface"
+      ],
+      "dimensions": [
+        0,
+        0,
+        0
+      ],
+      "author": "DetailKit contributors",
+      "license": "CC0-1.0",
+      "source": "Original procedural material",
+      "description": "Original procedural DetailKit material.",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "DK Starter · Kraft board",
+      "thumbnail": "thumbnails/surface-card.png"
+    },
+    {
+      "id": "detailkit.material.pine",
+      "name": "Raw pine",
+      "type": "MATERIAL",
+      "category": "Materials",
+      "tags": [
+        "pine",
+        "surface"
+      ],
+      "dimensions": [
+        0,
+        0,
+        0
+      ],
+      "author": "DetailKit contributors",
+      "license": "CC0-1.0",
+      "source": "Original procedural material",
+      "description": "Original procedural DetailKit material.",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "DK Starter · Raw pine",
+      "thumbnail": "thumbnails/surface-pine.png"
+    },
+    {
+      "id": "detailkit.material.steel",
+      "name": "Brushed steel",
+      "type": "MATERIAL",
+      "category": "Materials",
+      "tags": [
+        "steel",
+        "surface"
+      ],
+      "dimensions": [
+        0,
+        0,
+        0
+      ],
+      "author": "DetailKit contributors",
+      "license": "CC0-1.0",
+      "source": "Original procedural material",
+      "description": "Original procedural DetailKit material.",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "DK Starter · Brushed steel",
+      "thumbnail": "thumbnails/surface-steel.png"
+    },
+    {
+      "id": "detailkit.material.zinc",
+      "name": "Galvanized zinc",
+      "type": "MATERIAL",
+      "category": "Materials",
+      "tags": [
+        "zinc",
+        "surface"
+      ],
+      "dimensions": [
+        0,
+        0,
+        0
+      ],
+      "author": "DetailKit contributors",
+      "license": "CC0-1.0",
+      "source": "Original procedural material",
+      "description": "Original procedural DetailKit material.",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "DK Starter · Galvanized zinc",
+      "thumbnail": "thumbnails/surface-zinc.png"
+    },
+    {
+      "id": "detailkit.material.black",
+      "name": "Black rubber",
+      "type": "MATERIAL",
+      "category": "Materials",
+      "tags": [
+        "black",
+        "surface"
+      ],
+      "dimensions": [
+        0,
+        0,
+        0
+      ],
+      "author": "DetailKit contributors",
+      "license": "CC0-1.0",
+      "source": "Original procedural material",
+      "description": "Original procedural DetailKit material.",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "DK Starter · Black rubber",
+      "thumbnail": "thumbnails/surface-black.png"
+    },
+    {
+      "id": "detailkit.material.teal",
+      "name": "Petrol polymer",
+      "type": "MATERIAL",
+      "category": "Materials",
+      "tags": [
+        "teal",
+        "surface"
+      ],
+      "dimensions": [
+        0,
+        0,
+        0
+      ],
+      "author": "DetailKit contributors",
+      "license": "CC0-1.0",
+      "source": "Original procedural material",
+      "description": "Original procedural DetailKit material.",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "DK Starter · Petrol polymer",
+      "thumbnail": "thumbnails/surface-teal.png"
+    },
+    {
+      "id": "detailkit.material.red",
+      "name": "Oxide red",
+      "type": "MATERIAL",
+      "category": "Materials",
+      "tags": [
+        "red",
+        "surface"
+      ],
+      "dimensions": [
+        0,
+        0,
+        0
+      ],
+      "author": "DetailKit contributors",
+      "license": "CC0-1.0",
+      "source": "Original procedural material",
+      "description": "Original procedural DetailKit material.",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "DK Starter · Oxide red",
+      "thumbnail": "thumbnails/surface-red.png"
+    },
+    {
+      "id": "detailkit.material.cream",
+      "name": "Ivory glaze",
+      "type": "MATERIAL",
+      "category": "Materials",
+      "tags": [
+        "cream",
+        "surface"
+      ],
+      "dimensions": [
+        0,
+        0,
+        0
+      ],
+      "author": "DetailKit contributors",
+      "license": "CC0-1.0",
+      "source": "Original procedural material",
+      "description": "Original procedural DetailKit material.",
+      "file": "native/DetailKit-Starter.blend",
+      "datablock": "DK Starter · Ivory glaze",
+      "thumbnail": "thumbnails/surface-cream.png"
+    }
+  ],
+  "collections": [
+    {
+      "id": "detailkit.collection.warehouse-shelves",
+      "name": "Warehouse Shelves",
+      "type": "SET",
+      "category": "Asset Collections",
+      "tags": [
+        "warehouse",
+        "shelves"
+      ],
+      "license": "CC0-1.0",
+      "author": "DetailKit contributors",
+      "source": "DetailKit Starter Props",
+      "dimensions": [
+        0,
+        0,
+        0
+      ],
+      "description": "Reusable selection of props for warehouse shelves.",
+      "thumbnail": "thumbnails/shipping-carton.png",
+      "members": [
+        {
+          "id": "detailkit.prop.shipping-carton",
+          "weight": 1.5
+        },
+        {
+          "id": "detailkit.prop.mailer",
+          "weight": 1.5
+        },
+        {
+          "id": "detailkit.prop.archive-box",
+          "weight": 1.0
+        },
+        {
+          "id": "detailkit.prop.snap-lid-tote",
+          "weight": 1.0
+        },
+        {
+          "id": "detailkit.prop.freight-crate",
+          "weight": 1.0
+        },
+        {
+          "id": "detailkit.prop.small-lidded-bin",
+          "weight": 1.0
+        },
+        {
+          "id": "detailkit.prop.wire-shelf-basket",
+          "weight": 1.0
+        }
+      ],
+      "defaults": {
+        "spacing": 0.075,
+        "layout": "GRID"
+      }
+    },
+    {
+      "id": "detailkit.collection.kitchen-countertops",
+      "name": "Kitchen Countertops",
+      "type": "SET",
+      "category": "Asset Collections",
+      "tags": [
+        "kitchen",
+        "countertops"
+      ],
+      "license": "CC0-1.0",
+      "author": "DetailKit contributors",
+      "source": "DetailKit Starter Props",
+      "dimensions": [
+        0,
+        0,
+        0
+      ],
+      "description": "Reusable selection of props for kitchen countertops.",
+      "thumbnail": "thumbnails/oil-bottle.png",
+      "members": [
+        {
+          "id": "detailkit.prop.oil-bottle",
+          "weight": 1.5
+        },
+        {
+          "id": "detailkit.prop.mustard-bottle",
+          "weight": 1.5
+        },
+        {
+          "id": "detailkit.prop.spice-jar",
+          "weight": 1.0
+        },
+        {
+          "id": "detailkit.prop.coffee-mug",
+          "weight": 1.0
+        },
+        {
+          "id": "detailkit.prop.stockpot",
+          "weight": 1.0
+        },
+        {
+          "id": "detailkit.prop.food-box",
+          "weight": 1.0
+        },
+        {
+          "id": "detailkit.prop.cutting-board",
+          "weight": 1.0
+        }
+      ],
+      "defaults": {
+        "spacing": 0.075,
+        "layout": "GRID"
+      }
+    },
+    {
+      "id": "detailkit.collection.residential-clutter",
+      "name": "Residential Clutter",
+      "type": "SET",
+      "category": "Asset Collections",
+      "tags": [
+        "residential",
+        "clutter"
+      ],
+      "license": "CC0-1.0",
+      "author": "DetailKit contributors",
+      "source": "DetailKit Starter Props",
+      "dimensions": [
+        0,
+        0,
+        0
+      ],
+      "description": "Reusable selection of props for residential clutter.",
+      "thumbnail": "thumbnails/cloth-hardback.png",
+      "members": [
+        {
+          "id": "detailkit.prop.cloth-hardback",
+          "weight": 1.5
+        },
+        {
+          "id": "detailkit.prop.pocket-hardback",
+          "weight": 1.5
+        },
+        {
+          "id": "detailkit.prop.household-jar",
+          "weight": 1.0
+        },
+        {
+          "id": "detailkit.prop.table-clock",
+          "weight": 1.0
+        },
+        {
+          "id": "detailkit.prop.entryway-tray",
+          "weight": 1.0
+        },
+        {
+          "id": "detailkit.prop.reed-basket",
+          "weight": 1.0
+        }
+      ],
+      "defaults": {
+        "spacing": 0.075,
+        "layout": "GRID"
+      }
+    },
+    {
+      "id": "detailkit.collection.street-clutter",
+      "name": "Street Clutter",
+      "type": "SET",
+      "category": "Asset Collections",
+      "tags": [
+        "street",
+        "clutter"
+      ],
+      "license": "CC0-1.0",
+      "author": "DetailKit contributors",
+      "source": "DetailKit Starter Props",
+      "dimensions": [
+        0,
+        0,
+        0
+      ],
+      "description": "Reusable selection of props for street clutter.",
+      "thumbnail": "thumbnails/crumpled-paper.png",
+      "members": [
+        {
+          "id": "detailkit.prop.crumpled-paper",
+          "weight": 1.5
+        },
+        {
+          "id": "detailkit.prop.crushed-can",
+          "weight": 1.5
+        },
+        {
+          "id": "detailkit.prop.broken-brick",
+          "weight": 1.0
+        },
+        {
+          "id": "detailkit.prop.leaf-cluster",
+          "weight": 1.0
+        },
+        {
+          "id": "detailkit.prop.paper-cup",
+          "weight": 1.0
+        },
+        {
+          "id": "detailkit.prop.granite-gravel",
+          "weight": 1.0
+        }
+      ],
+      "defaults": {
+        "spacing": 0.055,
+        "layout": "CLUSTER"
+      }
+    },
+    {
+      "id": "detailkit.collection.industrial-workshops",
+      "name": "Industrial Workshops",
+      "type": "SET",
+      "category": "Asset Collections",
+      "tags": [
+        "industrial",
+        "workshops"
+      ],
+      "license": "CC0-1.0",
+      "author": "DetailKit contributors",
+      "source": "DetailKit Starter Props",
+      "dimensions": [
+        0,
+        0,
+        0
+      ],
+      "description": "Reusable selection of props for industrial workshops.",
+      "thumbnail": "thumbnails/red-toolbox.png",
+      "members": [
+        {
+          "id": "detailkit.prop.red-toolbox",
+          "weight": 1.5
+        },
+        {
+          "id": "detailkit.prop.equipment-case",
+          "weight": 1.5
+        },
+        {
+          "id": "detailkit.prop.steel-drum",
+          "weight": 1.0
+        },
+        {
+          "id": "detailkit.prop.oil-can",
+          "weight": 1.0
+        },
+        {
+          "id": "detailkit.prop.cable-reel",
+          "weight": 1.0
+        },
+        {
+          "id": "detailkit.prop.workshop-cartridge",
+          "weight": 1.0
+        },
+        {
+          "id": "detailkit.prop.combination-spanner",
+          "weight": 1.0
+        }
+      ],
+      "defaults": {
+        "spacing": 0.075,
+        "layout": "GRID"
+      }
+    },
+    {
+      "id": "detailkit.collection.storage-rooms",
+      "name": "Storage Rooms",
+      "type": "SET",
+      "category": "Asset Collections",
+      "tags": [
+        "storage",
+        "rooms"
+      ],
+      "license": "CC0-1.0",
+      "author": "DetailKit contributors",
+      "source": "DetailKit Starter Props",
+      "dimensions": [
+        0,
+        0,
+        0
+      ],
+      "description": "Reusable selection of props for storage rooms.",
+      "thumbnail": "thumbnails/archive-box.png",
+      "members": [
+        {
+          "id": "detailkit.prop.archive-box",
+          "weight": 1.5
+        },
+        {
+          "id": "detailkit.prop.small-lidded-bin",
+          "weight": 1.5
+        },
+        {
+          "id": "detailkit.prop.snap-lid-tote",
+          "weight": 1.0
+        },
+        {
+          "id": "detailkit.prop.lined-laundry-basket",
+          "weight": 1.0
+        },
+        {
+          "id": "detailkit.prop.market-crate",
+          "weight": 1.0
+        },
+        {
+          "id": "detailkit.prop.freight-crate",
+          "weight": 1.0
+        }
+      ],
+      "defaults": {
+        "spacing": 0.075,
+        "layout": "GRID"
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+DetailKit starter decal artwork
+SPDX-License-Identifier: CC0-1.0
+
+The PNG artwork and associated texture maps in this directory were created
+procedurally for DetailKit. The artwork is provided under Creative Commons
+CC0 1.0 Universal.
+
+https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+The artwork includes an original bitmap alphabet drawn in the generator.
+No external photographs, artwork, logo files, or font files are bundled in
+this collection. The generation script is part of the GPL-licensed source
+repository.

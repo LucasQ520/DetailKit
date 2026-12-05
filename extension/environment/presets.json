@@ -1,0 +1,3097 @@
+[
+  {
+    "version": 1,
+    "id": "detailkit.environment.japanese-alley",
+    "name": "Japanese Alley",
+    "description": "Air conditioners, service lines, drainage, modest signage and refuse along the edges of a residential service alley.",
+    "defaults": {
+      "seed": 24,
+      "cleanliness": 0.37,
+      "organization": 0.69,
+      "clustering": 0.66
+    },
+    "rules": [
+      {
+        "id": "air-conditioning",
+        "layer": "UTILITY",
+        "kind": "ASSEMBLY",
+        "zones": [
+          "WALL"
+        ],
+        "assembly": "AC",
+        "spacing": 0.17,
+        "window": [
+          0.16,
+          0.43,
+          0.75,
+          0.8
+        ],
+        "tag": "condenser",
+        "site_limit": 1,
+        "tier": 1
+      },
+      {
+        "id": "upper-grilles",
+        "layer": "ARCH",
+        "kind": "PART",
+        "zones": [
+          "WALL"
+        ],
+        "generator": "VENT_LOUVER",
+        "window": [
+          0.2,
+          0.18,
+          0.8,
+          0.85
+        ],
+        "options": {
+          "width": 0.44,
+          "height": 0.253,
+          "depth": 0.07
+        },
+        "count": 1,
+        "spacing": 0.11,
+        "tag": "vent",
+        "site_limit": 1,
+        "tier": 1
+      },
+      {
+        "id": "junctions",
+        "layer": "UTILITY",
+        "kind": "ASSEMBLY",
+        "zones": [
+          "WALL"
+        ],
+        "window": [
+          0.11,
+          0.26,
+          0.49,
+          0.48
+        ],
+        "count": 1,
+        "spacing": 0.061,
+        "tag": "service",
+        "site_limit": 1,
+        "tier": 1,
+        "assembly": "METER"
+      },
+      {
+        "id": "wall-conduit",
+        "layer": "LINES",
+        "kind": "ROUTE",
+        "zones": [
+          "UTILITY",
+          "EDGE",
+          "CEILING"
+        ],
+        "generator": "PIPE",
+        "tag": "pipe",
+        "strict": true,
+        "options": {
+          "diameter": 0.084,
+          "brackets": true,
+          "bracket_spacing": 0.95,
+          "mount_distance": 0.316,
+          "corner_radius": 0.1,
+          "connectors": false
+        },
+        "offset": 0,
+        "spacing": 0.07,
+        "tier": 1
+      },
+      {
+        "id": "overhead-utility",
+        "layer": "LINES",
+        "kind": "ROUTE",
+        "zones": [
+          "UTILITY",
+          "EDGE",
+          "CEILING"
+        ],
+        "generator": "CABLE",
+        "tag": "cable",
+        "strict": true,
+        "options": {
+          "diameter": 0.024,
+          "count": 3,
+          "sag": 0.11,
+          "spacing": 0.041,
+          "hardware": true
+        },
+        "offset": 0,
+        "spacing": 0.07,
+        "wall_mount": true,
+        "tier": 1
+      },
+      {
+        "id": "gutter",
+        "layer": "GROUND",
+        "kind": "ROUTE",
+        "zones": [
+          "UTILITY",
+          "EDGE",
+          "CEILING"
+        ],
+        "generator": "DRAIN_CHANNEL",
+        "tag": "drain",
+        "strict": true,
+        "options": {
+          "width": 0.29,
+          "depth": 0.11,
+          "spacing": 0.55
+        },
+        "offset": 0.12,
+        "spacing": 0.07,
+        "tier": 1
+      },
+      {
+        "id": "grate",
+        "layer": "GROUND",
+        "kind": "PART",
+        "zones": [
+          "GROUND",
+          "CORNER"
+        ],
+        "generator": "DRAIN_GRATE",
+        "window": [
+          0.32,
+          0.34,
+          0.62,
+          0.63
+        ],
+        "options": {
+          "width": 0.26,
+          "height": 0.29,
+          "depth": 0.029
+        },
+        "count": 1,
+        "spacing": 0.065,
+        "tag": "drain",
+        "site_limit": 1,
+        "tier": 1
+      },
+      {
+        "id": "community-posters",
+        "layer": "DECALS",
+        "kind": "DECAL",
+        "zones": [
+          "WALL"
+        ],
+        "assets": [
+          {
+            "id": "detailkit.decal.northline_poster",
+            "weight": 2.3
+          },
+          {
+            "id": "detailkit.decal.detail_district_works_notice",
+            "weight": 1
+          },
+          {
+            "id": "detailkit.decal.detail_riverside_market",
+            "weight": 1
+          }
+        ],
+        "count": 2,
+        "size": 0.247,
+        "spacing": 0.1,
+        "window": [
+          0.17,
+          0.27,
+          0.84,
+          0.74
+        ],
+        "tag": "notice",
+        "site_limit": 1,
+        "tier": 2,
+        "rotation": 5
+      },
+      {
+        "id": "service-warning",
+        "layer": "DECALS",
+        "kind": "DECAL",
+        "zones": [
+          "WALL"
+        ],
+        "assets": [
+          {
+            "id": "detailkit.decal.hot_oil_warning",
+            "weight": 1
+          }
+        ],
+        "count": 1,
+        "size": 0.19,
+        "spacing": 0.1,
+        "window": [
+          0.39,
+          0.44,
+          0.94,
+          0.82
+        ],
+        "grime": 0,
+        "tag": "service",
+        "site_limit": 1,
+        "tier": 1
+      },
+      {
+        "id": "refuse-collection-point",
+        "layer": "GROUND",
+        "kind": "PROP",
+        "zones": [
+          "GROUND",
+          "CORNER"
+        ],
+        "tag": "refuse",
+        "strict": true,
+        "assets": [
+          {
+            "id": "detailkit.prop.galvanized-trash-can",
+            "weight": 1
+          }
+        ],
+        "count": 1,
+        "spacing": 0.062,
+        "layout": "CLUSTER",
+        "window": [
+          0.24,
+          0.52,
+          0.43,
+          0.69
+        ],
+        "tier": 1,
+        "group": "Waste and recycling corner"
+      },
+      {
+        "id": "grouped-refuse",
+        "layer": "GROUND",
+        "kind": "PROP",
+        "zones": [
+          "GROUND",
+          "CORNER"
+        ],
+        "tag": "refuse",
+        "strict": true,
+        "assets": [
+          {
+            "id": "detailkit.prop.market-crate",
+            "weight": 3
+          },
+          {
+            "id": "detailkit.prop.flattened-sack",
+            "weight": 1
+          },
+          {
+            "id": "detailkit.prop.slumped-refuse",
+            "weight": 1.1
+          }
+        ],
+        "count": 1,
+        "spacing": 0.028,
+        "layout": "CLUSTER",
+        "scale": [
+          0.96,
+          1.06
+        ],
+        "rotation": 6,
+        "grime": 0.16,
+        "near": "refuse-collection-point",
+        "requires": [
+          "refuse-collection-point"
+        ],
+        "window": [
+          0.32,
+          0.14,
+          0.94,
+          0.83
+        ],
+        "tier": 2,
+        "group": "Waste and recycling corner",
+        "around": 0.82
+      },
+      {
+        "id": "parked-bicycle",
+        "layer": "GROUND",
+        "kind": "PROP",
+        "zones": [
+          "GROUND",
+          "CORNER"
+        ],
+        "tag": "cycle",
+        "strict": true,
+        "count": 1,
+        "layout": "GRID",
+        "window": [
+          0.38,
+          0.36,
+          0.66,
+          0.66
+        ],
+        "rotation": 3,
+        "spacing": 0.08,
+        "assets": [
+          {
+            "id": "detailkit.prop.city-bicycle",
+            "weight": 1
+          }
+        ],
+        "tier": 1,
+        "group": "Bicycle parking"
+      },
+      {
+        "id": "refuse-at-edge",
+        "layer": "GROUND",
+        "kind": "PROP",
+        "zones": [
+          "GROUND",
+          "CORNER"
+        ],
+        "assets": [
+          {
+            "id": "detailkit.prop.folded-wrapper",
+            "weight": 1
+          },
+          {
+            "id": "detailkit.prop.crushed-can",
+            "weight": 1
+          },
+          {
+            "id": "detailkit.prop.flattened-sack",
+            "weight": 1
+          },
+          {
+            "id": "detailkit.prop.leaf-cluster",
+            "weight": 1
+          }
+        ],
+        "count": 3,
+        "spacing": 0.064,
+        "scale": [
+          0.9,
+          1.08
+        ],
+        "rotation": 48,
+        "window": [
+          0.07,
+          0.1,
+          0.91,
+          0.84
+        ],
+        "grime": 0.64,
+        "layout": "EDGE",
+        "avoid_tags": [
+          "refuse"
+        ],
+        "tag": "litter",
+        "site_limit": 1,
+        "tier": 2,
+        "group": "Alley service-edge debris"
+      },
+      {
+        "id": "entry-landing",
+        "kind": "PART",
+        "layer": "ARCH",
+        "zones": [
+          "GROUND"
+        ],
+        "tag": "entrance landing",
+        "tier": 1,
+        "generator": "TREAD",
+        "options": {
+          "width": 0.49,
+          "height": 0.24,
+          "depth": 0.006,
+          "spacing": 0.027,
+          "detail": "LOW"
+        },
+        "strict": true,
+        "spacing": 0.035,
+        "window": [
+          0.36,
+          0.28,
+          0.65,
+          0.7
+        ]
+      },
+      {
+        "id": "entry-number",
+        "kind": "SIGN",
+        "layer": "DECALS",
+        "zones": [
+          "WALL"
+        ],
+        "tag": "entrance",
+        "tier": 1,
+        "sign": "ROOM",
+        "text": "07",
+        "size": 0.053,
+        "strict": true,
+        "spacing": 0.038,
+        "window": [
+          0.23,
+          0.24,
+          0.78,
+          0.8
+        ]
+      },
+      {
+        "id": "bicycle-stand",
+        "kind": "ROUTE",
+        "layer": "GROUND",
+        "zones": [
+          "EDGE",
+          "UTILITY"
+        ],
+        "tag": "bike rail",
+        "strict": true,
+        "tier": 1,
+        "generator": "SAFETY_RAIL",
+        "options": {
+          "width": 0.056,
+          "height": 0.53,
+          "rail_count": 1,
+          "spacing": 0.63,
+          "end_posts": true
+        },
+        "spacing": 0.045
+      },
+      {
+        "id": "recycling-satellites",
+        "kind": "PROP",
+        "layer": "GROUND",
+        "zones": [
+          "GROUND",
+          "CORNER"
+        ],
+        "tag": "refuse",
+        "tier": 3,
+        "group": "Waste and recycling corner",
+        "assets": [
+          {
+            "id": "detailkit.prop.flattened-sack",
+            "weight": 1
+          },
+          {
+            "id": "detailkit.prop.paper-cup",
+            "weight": 1
+          },
+          {
+            "id": "detailkit.prop.folded-wrapper",
+            "weight": 1
+          }
+        ],
+        "strict": true,
+        "count": 3,
+        "rotation": 28,
+        "spacing": 0.022,
+        "near": "refuse-collection-point",
+        "requires": [
+          "refuse-collection-point"
+        ],
+        "around": 0.88
+      },
+      {
+        "id": "residential-storage",
+        "kind": "PROP",
+        "layer": "GROUND",
+        "zones": [
+          "GROUND",
+          "CORNER"
+        ],
+        "tag": "household",
+        "tier": 2,
+        "group": "Household storage",
+        "assets": [
+          {
+            "id": "detailkit.prop.snap-lid-tote",
+            "weight": 3
+          },
+          {
+            "id": "detailkit.prop.market-crate",
+            "weight": 1
+          },
+          {
+            "id": "detailkit.prop.produce-crate",
+            "weight": 1
+          }
+        ],
+        "strict": true,
+        "spacing": 0.075,
+        "window": [
+          0.15,
+          0.24,
+          0.85,
+          0.75
+        ],
+        "count": 1,
+        "rotation": 6
+      },
+      {
+        "id": "residential-storage-companions",
+        "kind": "PROP",
+        "layer": "GROUND",
+        "zones": [
+          "GROUND",
+          "CORNER"
+        ],
+        "tag": "household",
+        "tier": 3,
+        "group": "Household storage",
+        "assets": [
+          {
+            "id": "detailkit.prop.small-lidded-bin",
+            "weight": 1
+          },
+          {
+            "id": "detailkit.prop.reed-basket",
+            "weight": 1
+          },
+          {
+            "id": "detailkit.prop.entryway-tray",
+            "weight": 1
+          }
+        ],
+        "strict": true,
+        "spacing": 0.046,
+        "count": 2,
+        "rotation": 9,
+        "near": "residential-storage",
+        "requires": [
+          "residential-storage"
+        ],
+        "around": 0.75
+      },
+      {
+        "id": "extra-notice",
+        "kind": "DECAL",
+        "layer": "DECALS",
+        "zones": [
+          "WALL"
+        ],
+        "tag": "notice",
+        "tier": 3,
+        "size": 0.136,
+        "assets": [
+          {
+            "id": "detailkit.decal.cycle_sticker",
+            "weight": 1
+          },
+          {
+            "id": "detailkit.decal.detail_district_works_notice",
+            "weight": 1
+          },
+          {
+            "id": "detailkit.decal.detail_camera_monitored",
+            "weight": 1
+          }
+        ],
+        "strict": true,
+        "count": 2,
+        "spacing": 0.04,
+        "rotation": 9,
+        "window": [
+          0.1,
+          0.1,
+          0.91,
+          0.92
+        ]
+      },
+      {
+        "id": "condenser-id",
+        "kind": "DECAL",
+        "layer": "DECALS",
+        "zones": [
+          "WALL"
+        ],
+        "tag": "condenser",
+        "tier": 3,
+        "size": 0.158,
+        "assets": [
+          {
+            "id": "detailkit.decal.detail_condenser_a3",
+            "weight": 1
+          }
+        ],
+        "strict": true,
+        "count": 1,
+        "spacing": 0.038,
+        "window": [
+          0.15,
+          0.16,
+          0.87,
+          0.87
+        ]
+      },
+      {
+        "id": "gully-wear",
+        "kind": "DECAL",
+        "layer": "DECALS",
+        "zones": [
+          "GROUND"
+        ],
+        "tag": "drain",
+        "tier": 3,
+        "size": 0.29,
+        "assets": [
+          {
+            "id": "detailkit.decal.detail_damp_seep",
+            "weight": 1
+          },
+          {
+            "id": "detailkit.decal.detail_rubber_scuffs",
+            "weight": 1
+          }
+        ],
+        "strict": true,
+        "count": 1,
+        "spacing": 0.021,
+        "rotation": 32
+      }
+    ],
+    "dependencies": [
+      "detailkit.decal.northline_poster",
+      "detailkit.decal.cycle_sticker",
+      "detailkit.decal.hot_oil_warning",
+      "detailkit.prop.tied-refuse",
+      "detailkit.prop.slumped-refuse",
+      "detailkit.prop.crushed-can",
+      "detailkit.prop.folded-wrapper"
+    ],
+    "notes": [
+      "Optional zone labels: entrance, entrance landing, bike rail and household. Keep the door opening and public path protected."
+    ]
+  },
+  {
+    "version": 1,
+    "id": "detailkit.environment.industrial-facility",
+    "name": "Industrial Facility",
+    "description": "Visible distribution and ventilation runs with service access, protected rail edges and restrained industrial storage.",
+    "defaults": {
+      "seed": 33,
+      "cleanliness": 0.57,
+      "organization": 0.85,
+      "spacing": 0.06
+    },
+    "rules": [
+      {
+        "id": "electrical-wall",
+        "layer": "UTILITY",
+        "kind": "ASSEMBLY",
+        "zones": [
+          "WALL",
+          "UTILITY"
+        ],
+        "assembly": "ELECTRICAL",
+        "spacing": 0.17,
+        "window": [
+          0.04,
+          0.22,
+          0.44,
+          0.71
+        ],
+        "tier": 1
+      },
+      {
+        "id": "extraction-run",
+        "layer": "UTILITY",
+        "kind": "ASSEMBLY",
+        "zones": [
+          "UTILITY",
+          "CEILING"
+        ],
+        "assembly": "VENTILATION",
+        "spacing": 0.17,
+        "tag": "duct",
+        "strict": true,
+        "tier": 1
+      },
+      {
+        "id": "process-pipes",
+        "layer": "LINES",
+        "kind": "ROUTE",
+        "zones": [
+          "UTILITY",
+          "EDGE",
+          "CEILING"
+        ],
+        "generator": "PIPE",
+        "tag": "pipe",
+        "strict": true,
+        "options": {
+          "diameter": 0.112,
+          "brackets": true,
+          "bracket_spacing": 0.95,
+          "mount_distance": 0.17,
+          "corner_radius": 0.19,
+          "connectors": true
+        },
+        "offset": 0,
+        "spacing": 0.07,
+        "tier": 1
+      },
+      {
+        "id": "guard-rail",
+        "layer": "ARCH",
+        "kind": "ROUTE",
+        "zones": [
+          "UTILITY",
+          "EDGE",
+          "CEILING"
+        ],
+        "generator": "SAFETY_RAIL",
+        "tag": "rail",
+        "strict": true,
+        "options": {
+          "height": 1.03,
+          "rail_count": 2,
+          "spacing": 1
+        },
+        "offset": 0,
+        "spacing": 0.07,
+        "tier": 1
+      },
+      {
+        "id": "vent-face",
+        "layer": "ARCH",
+        "kind": "PART",
+        "zones": [
+          "WALL"
+        ],
+        "generator": "VENT_GRILLE",
+        "window": [
+          0.65,
+          0.58,
+          0.96,
+          0.92
+        ],
+        "options": {
+          "width": 0.58,
+          "height": 0.36
+        },
+        "count": 1,
+        "spacing": 0.18,
+        "tier": 1
+      },
+      {
+        "id": "service-fasteners",
+        "layer": "ARCH",
+        "kind": "PART",
+        "zones": [
+          "WALL",
+          "EDGE"
+        ],
+        "generator": "HEX_BOLT",
+        "window": [
+          0.29,
+          0.4,
+          0.95,
+          0.49
+        ],
+        "options": {
+          "width": 0.027,
+          "height": 0.027
+        },
+        "count": 5,
+        "spacing": 0.18,
+        "tier": 1
+      },
+      {
+        "id": "drums-and-cases",
+        "layer": "GROUND",
+        "kind": "PROP",
+        "zones": [
+          "GROUND",
+          "CORNER"
+        ],
+        "assets": [
+          {
+            "id": "detailkit.prop.steel-drum",
+            "weight": 3
+          },
+          {
+            "id": "detailkit.prop.portable-gas-bottle",
+            "weight": 1.5
+          },
+          {
+            "id": "detailkit.prop.equipment-case",
+            "weight": 1
+          }
+        ],
+        "count": 4,
+        "spacing": 0.13,
+        "scale": [
+          0.96,
+          1.06
+        ],
+        "rotation": 12,
+        "window": [
+          0.11,
+          0.11,
+          0.93,
+          0.68
+        ],
+        "layout": "GRID",
+        "tier": 2
+      },
+      {
+        "id": "safety-posters",
+        "layer": "DECALS",
+        "kind": "DECAL",
+        "zones": [
+          "WALL"
+        ],
+        "assets": [
+          {
+            "id": "detailkit.decal.hot_oil_warning",
+            "weight": 2
+          },
+          {
+            "id": "detailkit.decal.control_plate",
+            "weight": 1
+          }
+        ],
+        "count": 2,
+        "size": 0.34,
+        "spacing": 0.1,
+        "window": [
+          0.43,
+          0.29,
+          0.94,
+          0.66
+        ],
+        "tier": 2
+      },
+      {
+        "id": "service-staging",
+        "kind": "PROP",
+        "layer": "GROUND",
+        "zones": [
+          "GROUND",
+          "CORNER"
+        ],
+        "tier": 3,
+        "near": "drums-and-cases",
+        "requires": [
+          "drums-and-cases"
+        ],
+        "around": 0.86,
+        "count": 3,
+        "spacing": 0.036,
+        "rotation": 17,
+        "group": "Service staging",
+        "assets": [
+          {
+            "id": "detailkit.prop.service-pail",
+            "weight": 1
+          },
+          {
+            "id": "detailkit.prop.cable-reel",
+            "weight": 1
+          },
+          {
+            "id": "detailkit.prop.equipment-case",
+            "weight": 1
+          }
+        ]
+      }
+    ],
+    "dependencies": [
+      "detailkit.prop.steel-drum",
+      "detailkit.prop.portable-gas-bottle",
+      "detailkit.prop.equipment-case",
+      "detailkit.decal.hot_oil_warning",
+      "detailkit.decal.control_plate"
+    ],
+    "notes": [
+      "A ventilation route needs an open curve labeled duct. Its terminal grille is matched to the generated duct socket."
+    ]
+  },
+  {
+    "version": 1,
+    "id": "detailkit.environment.commercial-kitchen",
+    "name": "Commercial Kitchen",
+    "description": "A working prep area with extraction, stacked crockery, utensil and condiment groups, and service shelf storage.",
+    "defaults": {
+      "seed": 71,
+      "cleanliness": 0.85,
+      "organization": 0.88,
+      "clustering": 0.45,
+      "spacing": 0.031
+    },
+    "rules": [
+      {
+        "id": "extraction",
+        "layer": "UTILITY",
+        "kind": "ASSEMBLY",
+        "zones": [
+          "UTILITY",
+          "CEILING"
+        ],
+        "assembly": "VENTILATION",
+        "spacing": 0.17,
+        "tag": "duct",
+        "strict": true,
+        "wall_mount": true,
+        "connect": true,
+        "tier": 1
+      },
+      {
+        "id": "extractor-face",
+        "layer": "ARCH",
+        "kind": "PART",
+        "zones": [
+          "WALL"
+        ],
+        "generator": "EXHAUST_FAN",
+        "window": [
+          0.56,
+          0.68,
+          0.92,
+          0.98
+        ],
+        "options": {
+          "width": 0.43,
+          "height": 0.43
+        },
+        "count": 1,
+        "spacing": 0.18,
+        "tag": "vent",
+        "site_limit": 1,
+        "tier": 1
+      },
+      {
+        "id": "floor-drain",
+        "layer": "GROUND",
+        "kind": "PART",
+        "zones": [
+          "GROUND"
+        ],
+        "generator": "FLOOR_DRAIN",
+        "window": [
+          0.26,
+          0.28,
+          0.65,
+          0.75
+        ],
+        "options": {
+          "width": 0.15,
+          "depth": 0.044
+        },
+        "count": 1,
+        "spacing": 0.18,
+        "tier": 1,
+        "tag": "drain",
+        "avoid_tags": [
+          "cleaning"
+        ]
+      },
+      {
+        "id": "prep-station",
+        "layer": "CLUTTER",
+        "kind": "PROP",
+        "zones": [
+          "TABLE"
+        ],
+        "assets": [
+          {
+            "id": "detailkit.prop.cutting-board",
+            "weight": 1
+          }
+        ],
+        "count": 1,
+        "spacing": 0.045,
+        "window": [
+          0.28,
+          0.32,
+          0.68,
+          0.76
+        ],
+        "layout": "GRID",
+        "tag": "prep",
+        "tier": 1,
+        "group": "Food preparation station"
+      },
+      {
+        "id": "countertop",
+        "layer": "CLUTTER",
+        "kind": "PROP",
+        "zones": [
+          "TABLE"
+        ],
+        "assets": [
+          {
+            "id": "detailkit.prop.balloon-whisk",
+            "weight": 2.1
+          },
+          {
+            "id": "detailkit.prop.soup-ladle",
+            "weight": 2.3
+          },
+          {
+            "id": "detailkit.prop.ramekin",
+            "weight": 2.4
+          },
+          {
+            "id": "detailkit.prop.food-box",
+            "weight": 1.6
+          },
+          {
+            "id": "detailkit.prop.side-saucer",
+            "weight": 1.5
+          }
+        ],
+        "count": 6,
+        "spacing": 0.021,
+        "scale": [
+          0.93,
+          1.04
+        ],
+        "rotation": 20,
+        "window": [
+          0.04,
+          0.22,
+          0.96,
+          0.95
+        ],
+        "layout": "CLUSTER",
+        "near": "prep-station",
+        "tag": "prep",
+        "tier": 2,
+        "group": "Food preparation station",
+        "requires": [
+          "prep-station"
+        ],
+        "around": 0.9
+      },
+      {
+        "id": "plates",
+        "layer": "CLUTTER",
+        "kind": "STACK",
+        "zones": [
+          "TABLE",
+          "SHELF"
+        ],
+        "assets": [
+          {
+            "id": "detailkit.prop.dinner-plate",
+            "weight": 1
+          }
+        ],
+        "count": 6,
+        "spacing": 0.07,
+        "rotation": 4,
+        "window": [
+          0.18,
+          0.16,
+          0.54,
+          0.78
+        ],
+        "tag": "plates",
+        "site_limit": 1,
+        "tier": 2
+      },
+      {
+        "id": "bowls",
+        "layer": "CLUTTER",
+        "kind": "STACK",
+        "zones": [
+          "TABLE",
+          "SHELF"
+        ],
+        "assets": [
+          {
+            "id": "detailkit.prop.cereal-bowl",
+            "weight": 1
+          }
+        ],
+        "count": 4,
+        "spacing": 0.055,
+        "rotation": 4,
+        "window": [
+          0.49,
+          0.2,
+          0.89,
+          0.84
+        ],
+        "tag": "bowls",
+        "site_limit": 1,
+        "tier": 2
+      },
+      {
+        "id": "open-shelf",
+        "layer": "CLUTTER",
+        "kind": "PROP",
+        "zones": [
+          "SHELF"
+        ],
+        "assets": [
+          {
+            "id": "detailkit.prop.food-box",
+            "weight": 2.5
+          },
+          {
+            "id": "detailkit.prop.coffee-mug",
+            "weight": 1.6
+          },
+          {
+            "id": "detailkit.prop.household-jar",
+            "weight": 1.9
+          },
+          {
+            "id": "detailkit.prop.spice-jar",
+            "weight": 0.65
+          }
+        ],
+        "count": 5,
+        "spacing": 0.039,
+        "scale": [
+          0.9,
+          1.05
+        ],
+        "rotation": 12,
+        "layout": "GRID",
+        "tag": "dry storage",
+        "tier": 2,
+        "group": "Dry storage and service stock"
+      },
+      {
+        "id": "cleaning-label",
+        "layer": "DECALS",
+        "kind": "DECAL",
+        "zones": [
+          "WALL"
+        ],
+        "assets": [
+          {
+            "id": "detailkit.decal.hot_oil_warning",
+            "weight": 1
+          }
+        ],
+        "count": 1,
+        "size": 0.24,
+        "spacing": 0.1,
+        "window": [
+          0.11,
+          0.54,
+          0.41,
+          0.77
+        ],
+        "tier": 2
+      },
+      {
+        "id": "cookware-base",
+        "kind": "PROP",
+        "layer": "CLUTTER",
+        "zones": [
+          "TABLE"
+        ],
+        "tag": "prep",
+        "tier": 2,
+        "group": "Food preparation station",
+        "assets": [
+          {
+            "id": "detailkit.prop.stockpot",
+            "weight": 1
+          }
+        ],
+        "count": 1,
+        "spacing": 0.048,
+        "layout": "GRID",
+        "window": [
+          0.68,
+          0.36,
+          0.9,
+          0.81
+        ]
+      },
+      {
+        "id": "condiment-base",
+        "kind": "PROP",
+        "layer": "CLUTTER",
+        "zones": [
+          "TABLE"
+        ],
+        "tag": "condiment",
+        "tier": 2,
+        "group": "Condiment station",
+        "assets": [
+          {
+            "id": "detailkit.prop.oil-bottle",
+            "weight": 1
+          }
+        ],
+        "strict": true,
+        "count": 1,
+        "spacing": 0.026,
+        "window": [
+          0.22,
+          0.31,
+          0.76,
+          0.84
+        ]
+      },
+      {
+        "id": "condiment-bottles",
+        "kind": "PROP",
+        "layer": "CLUTTER",
+        "zones": [
+          "TABLE"
+        ],
+        "tag": "condiment",
+        "tier": 2,
+        "group": "Condiment station",
+        "assets": [
+          {
+            "id": "detailkit.prop.mustard-bottle",
+            "weight": 1
+          },
+          {
+            "id": "detailkit.prop.spice-jar",
+            "weight": 1
+          },
+          {
+            "id": "detailkit.prop.household-jar",
+            "weight": 1
+          },
+          {
+            "id": "detailkit.prop.ramekin",
+            "weight": 1
+          }
+        ],
+        "strict": true,
+        "count": 5,
+        "spacing": 0.025,
+        "rotation": 10,
+        "window": [
+          0.09,
+          0.2,
+          0.91,
+          0.91
+        ],
+        "near": "condiment-base",
+        "requires": [
+          "condiment-base"
+        ],
+        "around": 0.62
+      },
+      {
+        "id": "prep-condiments",
+        "kind": "PROP",
+        "layer": "CLUTTER",
+        "zones": [
+          "TABLE"
+        ],
+        "tag": "prep",
+        "tier": 2,
+        "group": "Food preparation station",
+        "assets": [
+          {
+            "id": "detailkit.prop.oil-bottle",
+            "weight": 1
+          },
+          {
+            "id": "detailkit.prop.mustard-bottle",
+            "weight": 1
+          },
+          {
+            "id": "detailkit.prop.spice-jar",
+            "weight": 1
+          }
+        ],
+        "count": 3,
+        "spacing": 0.032,
+        "rotation": 9,
+        "window": [
+          0.13,
+          0.48,
+          0.93,
+          0.94
+        ],
+        "near": "prep-station",
+        "requires": [
+          "prep-station"
+        ],
+        "around": 0.99
+      },
+      {
+        "id": "lower-storage",
+        "kind": "PROP",
+        "layer": "CLUTTER",
+        "zones": [
+          "SHELF"
+        ],
+        "tag": "under counter",
+        "tier": 2,
+        "group": "Under-counter food storage",
+        "assets": [
+          {
+            "id": "detailkit.prop.market-crate",
+            "weight": 3
+          },
+          {
+            "id": "detailkit.prop.food-box",
+            "weight": 2.4
+          },
+          {
+            "id": "detailkit.prop.stockpot",
+            "weight": 2
+          },
+          {
+            "id": "detailkit.prop.snap-lid-tote",
+            "weight": 1
+          }
+        ],
+        "strict": true,
+        "count": 4,
+        "spacing": 0.065,
+        "rotation": 8,
+        "layout": "GRID"
+      },
+      {
+        "id": "cleaning-base",
+        "kind": "PROP",
+        "layer": "CLUTTER",
+        "zones": [
+          "SHELF",
+          "TABLE",
+          "GROUND"
+        ],
+        "tag": "cleaning",
+        "tier": 2,
+        "group": "Cleaning station",
+        "assets": [
+          {
+            "id": "detailkit.prop.service-pail",
+            "weight": 2
+          },
+          {
+            "id": "detailkit.prop.small-lidded-bin",
+            "weight": 1
+          }
+        ],
+        "strict": true,
+        "count": 1,
+        "spacing": 0.055,
+        "layout": "GRID",
+        "window": [
+          0.24,
+          0.32,
+          0.65,
+          0.77
+        ]
+      },
+      {
+        "id": "cleaning-supplies",
+        "kind": "PROP",
+        "layer": "CLUTTER",
+        "zones": [
+          "SHELF",
+          "TABLE",
+          "GROUND"
+        ],
+        "tag": "cleaning",
+        "tier": 2,
+        "group": "Cleaning station",
+        "assets": [
+          {
+            "id": "detailkit.prop.spray-cleaner",
+            "weight": 1
+          }
+        ],
+        "strict": true,
+        "count": 1,
+        "spacing": 0.025,
+        "near": "cleaning-base",
+        "requires": [
+          "cleaning-base"
+        ],
+        "around": 0.57,
+        "rotation": 14,
+        "window": [
+          0.1,
+          0.14,
+          0.93,
+          0.85
+        ]
+      },
+      {
+        "id": "cleaning-brush",
+        "kind": "PROP",
+        "layer": "CLUTTER",
+        "zones": [
+          "SHELF",
+          "TABLE",
+          "GROUND"
+        ],
+        "tag": "cleaning",
+        "tier": 2,
+        "group": "Cleaning station",
+        "assets": [
+          {
+            "id": "detailkit.prop.cleaning-brush",
+            "weight": 1
+          }
+        ],
+        "strict": true,
+        "count": 1,
+        "spacing": 0.025,
+        "near": "cleaning-base",
+        "requires": [
+          "cleaning-base"
+        ],
+        "around": 0.57,
+        "rotation": 14,
+        "window": [
+          0.1,
+          0.14,
+          0.93,
+          0.85
+        ]
+      },
+      {
+        "id": "cleaning-caddy",
+        "kind": "PROP",
+        "layer": "CLUTTER",
+        "zones": [
+          "SHELF",
+          "TABLE",
+          "GROUND"
+        ],
+        "tag": "cleaning",
+        "tier": 2,
+        "group": "Cleaning station",
+        "assets": [
+          {
+            "id": "detailkit.prop.small-lidded-bin",
+            "weight": 1
+          }
+        ],
+        "strict": true,
+        "count": 1,
+        "spacing": 0.025,
+        "near": "cleaning-base",
+        "requires": [
+          "cleaning-base"
+        ],
+        "around": 0.57,
+        "rotation": 14,
+        "window": [
+          0.1,
+          0.14,
+          0.93,
+          0.85
+        ]
+      },
+      {
+        "id": "prep-detail",
+        "kind": "PROP",
+        "layer": "CLUTTER",
+        "zones": [
+          "TABLE"
+        ],
+        "tag": "prep",
+        "tier": 3,
+        "group": "Food preparation station",
+        "assets": [
+          {
+            "id": "detailkit.prop.ramekin",
+            "weight": 1
+          },
+          {
+            "id": "detailkit.prop.side-saucer",
+            "weight": 1
+          },
+          {
+            "id": "detailkit.prop.coffee-mug",
+            "weight": 1
+          },
+          {
+            "id": "detailkit.prop.spice-jar",
+            "weight": 1
+          }
+        ],
+        "count": 5,
+        "spacing": 0.022,
+        "rotation": 19,
+        "near": "prep-station",
+        "requires": [
+          "prep-station"
+        ],
+        "around": 0.98,
+        "window": [
+          0.05,
+          0.2,
+          0.94,
+          0.93
+        ]
+      },
+      {
+        "id": "dry-stock-detail",
+        "kind": "PROP",
+        "layer": "CLUTTER",
+        "zones": [
+          "SHELF"
+        ],
+        "tag": "dry storage",
+        "tier": 3,
+        "group": "Dry storage and service stock",
+        "assets": [
+          {
+            "id": "detailkit.prop.food-box",
+            "weight": 1
+          },
+          {
+            "id": "detailkit.prop.household-jar",
+            "weight": 1
+          },
+          {
+            "id": "detailkit.prop.coffee-mug",
+            "weight": 1
+          },
+          {
+            "id": "detailkit.prop.spice-jar",
+            "weight": 1
+          }
+        ],
+        "count": 5,
+        "spacing": 0.029,
+        "rotation": 17
+      },
+      {
+        "id": "lower-spares",
+        "kind": "PROP",
+        "layer": "CLUTTER",
+        "zones": [
+          "SHELF"
+        ],
+        "tag": "under counter",
+        "tier": 3,
+        "group": "Under-counter food storage",
+        "assets": [
+          {
+            "id": "detailkit.prop.side-saucer",
+            "weight": 1
+          },
+          {
+            "id": "detailkit.prop.food-box",
+            "weight": 1
+          },
+          {
+            "id": "detailkit.prop.household-jar",
+            "weight": 1
+          },
+          {
+            "id": "detailkit.prop.coffee-mug",
+            "weight": 1
+          }
+        ],
+        "strict": true,
+        "count": 3,
+        "spacing": 0.035,
+        "rotation": 16
+      },
+      {
+        "id": "extraction-service-mark",
+        "kind": "DECAL",
+        "layer": "DECALS",
+        "zones": [
+          "WALL"
+        ],
+        "tag": "vent",
+        "tier": 3,
+        "size": 0.175,
+        "assets": [
+          {
+            "id": "detailkit.decal.detail_exhaust_ef07",
+            "weight": 1
+          },
+          {
+            "id": "detailkit.decal.detail_hot_surface",
+            "weight": 1
+          }
+        ],
+        "strict": true,
+        "count": 1,
+        "spacing": 0.035,
+        "window": [
+          0.19,
+          0.18,
+          0.89,
+          0.79
+        ]
+      }
+    ],
+    "dependencies": [
+      "detailkit.collection.kitchen-countertops",
+      "detailkit.prop.soup-ladle",
+      "detailkit.prop.balloon-whisk",
+      "detailkit.prop.ramekin",
+      "detailkit.prop.dinner-plate",
+      "detailkit.prop.cereal-bowl",
+      "detailkit.prop.food-box",
+      "detailkit.prop.coffee-mug",
+      "detailkit.prop.spice-jar",
+      "detailkit.prop.household-jar",
+      "detailkit.decal.hot_oil_warning"
+    ],
+    "notes": [
+      "Label an editable open curve duct. Start on top of the hood and end at the exterior wall, with a perpendicular approach at both ends.",
+      "DetailKit seats both collars on the existing surfaces. It does not cut the hood or wall.",
+      "The ceiling or support rails must be within reach of the duct hangers.",
+      "Optional labels condiment, under counter and cleaning separate food areas from washing supplies."
+    ]
+  },
+  {
+    "version": 1,
+    "id": "detailkit.environment.residential-building",
+    "name": "Residential Building",
+    "description": "Room identifiers, compact grilles and service fittings with organized household storage.",
+    "defaults": {
+      "seed": 18,
+      "cleanliness": 0.78,
+      "organization": 0.81
+    },
+    "rules": [
+      {
+        "id": "grille",
+        "layer": "ARCH",
+        "kind": "PART",
+        "zones": [
+          "WALL"
+        ],
+        "generator": "VENT_GRILLE",
+        "window": [
+          0.08,
+          0.68,
+          0.65,
+          0.94
+        ],
+        "options": {
+          "width": 0.38,
+          "height": 0.24
+        },
+        "count": 1,
+        "spacing": 0.18,
+        "tier": 1
+      },
+      {
+        "id": "light",
+        "layer": "UTILITY",
+        "kind": "PART",
+        "zones": [
+          "WALL",
+          "CEILING"
+        ],
+        "generator": "LIGHT_FIXTURE",
+        "window": [
+          0.15,
+          0.62,
+          0.95,
+          0.95
+        ],
+        "options": {
+          "width": 0.74
+        },
+        "count": 1,
+        "spacing": 0.18,
+        "tier": 1
+      },
+      {
+        "id": "service-box",
+        "layer": "UTILITY",
+        "kind": "PART",
+        "zones": [
+          "WALL",
+          "UTILITY"
+        ],
+        "generator": "JUNCTION_BOX",
+        "window": [
+          0.56,
+          0.28,
+          0.96,
+          0.62
+        ],
+        "options": {},
+        "count": 1,
+        "spacing": 0.18,
+        "tier": 1
+      },
+      {
+        "id": "service-line",
+        "layer": "LINES",
+        "kind": "ROUTE",
+        "zones": [
+          "UTILITY",
+          "EDGE",
+          "CEILING"
+        ],
+        "generator": "PIPE",
+        "tag": "pipe",
+        "strict": true,
+        "options": {
+          "diameter": 0.064,
+          "brackets": true,
+          "bracket_spacing": 0.7,
+          "mount_distance": 0.11,
+          "connectors": false
+        },
+        "offset": 0,
+        "spacing": 0.07,
+        "tier": 1
+      },
+      {
+        "id": "room-number",
+        "layer": "DECALS",
+        "kind": "SIGN",
+        "zones": [
+          "WALL"
+        ],
+        "sign": "ROOM",
+        "text": "204",
+        "size": 0.14,
+        "window": [
+          0.46,
+          0.48,
+          0.91,
+          0.83
+        ],
+        "spacing": 0.18,
+        "tier": 1
+      },
+      {
+        "id": "household-storage",
+        "layer": "CLUTTER",
+        "kind": "PROP",
+        "zones": [
+          "TABLE",
+          "SHELF"
+        ],
+        "assets": [
+          {
+            "id": "detailkit.collection.residential-clutter",
+            "weight": 2
+          },
+          {
+            "id": "detailkit.prop.small-lidded-bin",
+            "weight": 1
+          }
+        ],
+        "count": 7,
+        "spacing": 0.072,
+        "scale": [
+          0.9,
+          1.08
+        ],
+        "rotation": 12,
+        "layout": "GRID",
+        "tier": 2
+      },
+      {
+        "id": "entryway",
+        "layer": "GROUND",
+        "kind": "PROP",
+        "zones": [
+          "CORNER"
+        ],
+        "assets": [
+          {
+            "id": "detailkit.prop.lined-laundry-basket",
+            "weight": 2
+          },
+          {
+            "id": "detailkit.prop.work-boot",
+            "weight": 1
+          },
+          {
+            "id": "detailkit.prop.reed-basket",
+            "weight": 1
+          }
+        ],
+        "count": 2,
+        "spacing": 0.13,
+        "scale": [
+          0.9,
+          1.08
+        ],
+        "rotation": 8,
+        "tier": 2
+      },
+      {
+        "id": "shelf-household-detail",
+        "kind": "PROP",
+        "layer": "CLUTTER",
+        "zones": [
+          "TABLE",
+          "SHELF"
+        ],
+        "tier": 3,
+        "near": "household-storage",
+        "requires": [
+          "household-storage"
+        ],
+        "around": 0.61,
+        "count": 3,
+        "spacing": 0.036,
+        "rotation": 17,
+        "group": "Shelf household detail",
+        "assets": [
+          {
+            "id": "detailkit.prop.household-jar",
+            "weight": 1
+          },
+          {
+            "id": "detailkit.prop.reed-basket",
+            "weight": 1
+          },
+          {
+            "id": "detailkit.prop.entryway-tray",
+            "weight": 1
+          }
+        ]
+      }
+    ],
+    "dependencies": [
+      "detailkit.collection.residential-clutter",
+      "detailkit.prop.small-lidded-bin",
+      "detailkit.prop.lined-laundry-basket",
+      "detailkit.prop.work-boot",
+      "detailkit.prop.reed-basket"
+    ],
+    "notes": [
+      "Room numbering is a native editable text sign. A custom preset can change the text."
+    ]
+  },
+  {
+    "version": 1,
+    "id": "detailkit.environment.warehouse",
+    "name": "Warehouse",
+    "description": "Stock arranged on shelves, stacks on cleared bases, pallet parking and restrained floor markings.",
+    "defaults": {
+      "seed": 87,
+      "cleanliness": 0.59,
+      "organization": 0.94,
+      "spacing": 0.043
+    },
+    "rules": [
+      {
+        "id": "stocked-bay",
+        "layer": "UTILITY",
+        "kind": "ASSEMBLY",
+        "zones": [
+          "SHELF"
+        ],
+        "assembly": "STORAGE",
+        "spacing": 0.04,
+        "assets": [
+          {
+            "id": "detailkit.collection.warehouse-shelves",
+            "weight": 3
+          },
+          {
+            "id": "detailkit.prop.freight-crate",
+            "weight": 1
+          }
+        ],
+        "count": 7,
+        "layout": "GRID",
+        "window": [
+          0.08,
+          0.17,
+          0.91,
+          0.96
+        ],
+        "scale": [
+          0.86,
+          1.09
+        ],
+        "rotation": 5,
+        "tier": 2
+      },
+      {
+        "id": "box-stacks",
+        "layer": "CLUTTER",
+        "kind": "STACK",
+        "zones": [
+          "SHELF",
+          "GROUND"
+        ],
+        "assets": [
+          {
+            "id": "detailkit.prop.shipping-carton",
+            "weight": 1
+          }
+        ],
+        "count": 3,
+        "spacing": 0.1,
+        "rotation": 3,
+        "tag": "stack",
+        "strict": true,
+        "window": [
+          0.12,
+          0.06,
+          0.89,
+          0.94
+        ],
+        "tier": 2
+      },
+      {
+        "id": "staged-pallets",
+        "layer": "GROUND",
+        "kind": "PROP",
+        "zones": [
+          "GROUND",
+          "CORNER"
+        ],
+        "tag": "pallets",
+        "strict": true,
+        "assets": [
+          {
+            "id": "detailkit.prop.warehouse-pallet",
+            "weight": 3
+          },
+          {
+            "id": "detailkit.prop.half-pallet",
+            "weight": 2
+          }
+        ],
+        "count": 2,
+        "spacing": 0.1,
+        "layout": "GRID",
+        "scale": [
+          0.98,
+          1.02
+        ],
+        "rotation": 3,
+        "tier": 2
+      },
+      {
+        "id": "pallet-storage",
+        "layer": "GROUND",
+        "kind": "PROP",
+        "zones": [
+          "GROUND",
+          "CORNER"
+        ],
+        "assets": [
+          {
+            "id": "detailkit.prop.warehouse-pallet",
+            "weight": 3
+          },
+          {
+            "id": "detailkit.prop.half-pallet",
+            "weight": 2
+          },
+          {
+            "id": "detailkit.prop.market-crate",
+            "weight": 1
+          },
+          {
+            "id": "detailkit.prop.steel-drum",
+            "weight": 1
+          }
+        ],
+        "count": 3,
+        "spacing": 0.13,
+        "scale": [
+          0.99,
+          1.02
+        ],
+        "rotation": 2,
+        "layout": "GRID",
+        "window": [
+          0.09,
+          0.13,
+          0.96,
+          0.89
+        ],
+        "avoid_tags": [
+          "stack",
+          "markings",
+          "pallets"
+        ],
+        "near": "staged-pallets",
+        "tier": 2
+      },
+      {
+        "id": "service-light",
+        "layer": "UTILITY",
+        "kind": "PART",
+        "zones": [
+          "WALL",
+          "CEILING"
+        ],
+        "generator": "LIGHT_FIXTURE",
+        "window": [
+          0.1,
+          0.7,
+          0.9,
+          0.96
+        ],
+        "options": {
+          "width": 0.94
+        },
+        "count": 2,
+        "spacing": 0.18,
+        "tier": 1
+      },
+      {
+        "id": "fixture-panel",
+        "layer": "UTILITY",
+        "kind": "PART",
+        "zones": [
+          "WALL"
+        ],
+        "generator": "ACCESS_PANEL",
+        "window": [
+          0.69,
+          0.35,
+          0.98,
+          0.7
+        ],
+        "options": {
+          "width": 0.42,
+          "height": 0.49
+        },
+        "count": 1,
+        "spacing": 0.18,
+        "tier": 1
+      },
+      {
+        "id": "service-lane",
+        "layer": "DECALS",
+        "kind": "DECAL",
+        "zones": [
+          "GROUND"
+        ],
+        "assets": [
+          {
+            "id": "detailkit.decal.service_arrow",
+            "weight": 1
+          }
+        ],
+        "count": 1,
+        "size": 0.74,
+        "spacing": 0.12,
+        "tag": "markings",
+        "window": [
+          0.08,
+          0.22,
+          0.95,
+          0.83
+        ],
+        "strict": true,
+        "tier": 2
+      },
+      {
+        "id": "bay-id",
+        "layer": "DECALS",
+        "kind": "SIGN",
+        "zones": [
+          "WALL"
+        ],
+        "sign": "ID",
+        "text": "STORAGE / BAY 04",
+        "size": 0.12,
+        "window": [
+          0.06,
+          0.72,
+          0.66,
+          0.96
+        ],
+        "tier": 1
+      },
+      {
+        "id": "pallet-bay-detail",
+        "kind": "PROP",
+        "layer": "GROUND",
+        "zones": [
+          "GROUND",
+          "CORNER"
+        ],
+        "tier": 3,
+        "near": "staged-pallets",
+        "requires": [
+          "staged-pallets"
+        ],
+        "around": 0.91,
+        "count": 3,
+        "spacing": 0.036,
+        "rotation": 17,
+        "group": "Pallet bay detail",
+        "assets": [
+          {
+            "id": "detailkit.prop.mailer",
+            "weight": 1
+          },
+          {
+            "id": "detailkit.prop.discarded-strapping",
+            "weight": 1
+          },
+          {
+            "id": "detailkit.prop.flattened-sack",
+            "weight": 1
+          }
+        ]
+      }
+    ],
+    "dependencies": [
+      "detailkit.collection.warehouse-shelves",
+      "detailkit.prop.freight-crate",
+      "detailkit.prop.shipping-carton",
+      "detailkit.prop.warehouse-pallet",
+      "detailkit.prop.half-pallet",
+      "detailkit.prop.market-crate",
+      "detailkit.prop.steel-drum",
+      "detailkit.decal.service_arrow"
+    ],
+    "notes": [
+      "Use the stack label to request a carton stack. Doorways and traffic lanes can be protected with Exclusion zones."
+    ]
+  },
+  {
+    "version": 1,
+    "id": "detailkit.environment.workshop",
+    "name": "Workshop",
+    "description": "Worktop equipment and tools, metal containers and spare electrical services around a functional bench.",
+    "defaults": {
+      "seed": 49,
+      "cleanliness": 0.36,
+      "organization": 0.67,
+      "clustering": 0.65
+    },
+    "rules": [
+      {
+        "id": "bench-anchor",
+        "layer": "CLUTTER",
+        "kind": "PROP",
+        "zones": [
+          "TABLE"
+        ],
+        "tag": "bench",
+        "site_limit": 1,
+        "count": 1,
+        "spacing": 0.055,
+        "window": [
+          0.2,
+          0.31,
+          0.58,
+          0.75
+        ],
+        "assets": [
+          {
+            "id": "detailkit.prop.red-toolbox",
+            "weight": 1
+          }
+        ],
+        "tier": 1,
+        "group": "Maintenance bench"
+      },
+      {
+        "id": "bench-tools",
+        "layer": "CLUTTER",
+        "kind": "PROP",
+        "zones": [
+          "TABLE",
+          "SHELF"
+        ],
+        "assets": [
+          {
+            "id": "detailkit.prop.combination-spanner",
+            "weight": 2.3
+          },
+          {
+            "id": "detailkit.prop.oil-can",
+            "weight": 1.7
+          },
+          {
+            "id": "detailkit.prop.small-lidded-bin",
+            "weight": 1.8
+          },
+          {
+            "id": "detailkit.prop.workshop-cartridge",
+            "weight": 0.7
+          },
+          {
+            "id": "detailkit.prop.equipment-case",
+            "weight": 1.4
+          },
+          {
+            "id": "detailkit.prop.cleaning-brush",
+            "weight": 1.4
+          }
+        ],
+        "count": 7,
+        "spacing": 0.032,
+        "scale": [
+          0.9,
+          1.08
+        ],
+        "rotation": 18,
+        "layout": "CLUSTER",
+        "near": "bench-anchor",
+        "tag": "bench",
+        "tier": 2,
+        "group": "Maintenance bench",
+        "around": 1.04,
+        "requires": [
+          "bench-anchor"
+        ],
+        "window": [
+          0.1,
+          0.16,
+          0.94,
+          0.93
+        ]
+      },
+      {
+        "id": "floor-equipment",
+        "layer": "GROUND",
+        "kind": "PROP",
+        "zones": [
+          "GROUND",
+          "CORNER"
+        ],
+        "assets": [
+          {
+            "id": "detailkit.prop.freight-crate",
+            "weight": 3
+          },
+          {
+            "id": "detailkit.prop.cable-reel",
+            "weight": 3
+          },
+          {
+            "id": "detailkit.prop.steel-drum",
+            "weight": 1.1
+          },
+          {
+            "id": "detailkit.prop.service-pail",
+            "weight": 1.7
+          }
+        ],
+        "count": 3,
+        "spacing": 0.092,
+        "scale": [
+          0.94,
+          1.1
+        ],
+        "rotation": 12,
+        "grime": 0.23,
+        "tag": "equipment",
+        "site_limit": 1,
+        "layout": "GRID",
+        "tier": 2,
+        "group": "Workshop containers and cable"
+      },
+      {
+        "id": "reserve-cable-reel",
+        "kind": "PROP",
+        "layer": "CLUTTER",
+        "zones": [
+          "SHELF"
+        ],
+        "tag": "reserve",
+        "strict": true,
+        "tier": 2,
+        "group": "Under-bench reserve",
+        "layout": "GRID",
+        "window": [
+          0.69,
+          0.26,
+          0.89,
+          0.74
+        ],
+        "spacing": 0.061,
+        "assets": [
+          {
+            "id": "detailkit.prop.cable-reel",
+            "weight": 1
+          }
+        ]
+      },
+      {
+        "id": "bench-spares",
+        "layer": "CLUTTER",
+        "kind": "PROP",
+        "zones": [
+          "SHELF"
+        ],
+        "tag": "reserve",
+        "strict": true,
+        "layout": "GRID",
+        "count": 4,
+        "spacing": 0.061,
+        "assets": [
+          {
+            "id": "detailkit.prop.equipment-case",
+            "weight": 3
+          },
+          {
+            "id": "detailkit.prop.market-crate",
+            "weight": 2
+          },
+          {
+            "id": "detailkit.prop.service-pail",
+            "weight": 1
+          }
+        ],
+        "tier": 2,
+        "group": "Under-bench reserve",
+        "rotation": 8
+      },
+      {
+        "id": "bench-light",
+        "layer": "UTILITY",
+        "kind": "PART",
+        "zones": [
+          "WALL",
+          "CEILING"
+        ],
+        "generator": "LIGHT_FIXTURE",
+        "window": [
+          0.58,
+          0.57,
+          0.87,
+          0.91
+        ],
+        "options": {},
+        "count": 1,
+        "spacing": 0.18,
+        "tag": "task light",
+        "site_limit": 1,
+        "tier": 1
+      },
+      {
+        "id": "bench-power",
+        "layer": "UTILITY",
+        "kind": "ASSEMBLY",
+        "zones": [
+          "WALL"
+        ],
+        "assembly": "ELECTRICAL",
+        "spacing": 0.17,
+        "window": [
+          0.25,
+          0.2,
+          0.51,
+          0.62
+        ],
+        "tag": "power",
+        "site_limit": 1,
+        "tier": 1
+      },
+      {
+        "id": "oil-spill",
+        "layer": "DECALS",
+        "kind": "DECAL",
+        "zones": [
+          "GROUND",
+          "TABLE"
+        ],
+        "assets": [
+          {
+            "id": "detailkit.decal.oil_stain",
+            "weight": 1
+          }
+        ],
+        "count": 2,
+        "size": 0.36,
+        "spacing": 0.1,
+        "grime": 0.9,
+        "tier": 2
+      },
+      {
+        "id": "wall-tool-board",
+        "kind": "ASSEMBLY",
+        "layer": "UTILITY",
+        "zones": [
+          "WALL"
+        ],
+        "tag": "task light",
+        "strict": true,
+        "tier": 2,
+        "assembly": "TOOL_WALL",
+        "spacing": 0.04,
+        "window": [
+          0.23,
+          0.25,
+          0.58,
+          0.68
+        ]
+      },
+      {
+        "id": "bench-small-tools",
+        "kind": "PROP",
+        "layer": "CLUTTER",
+        "zones": [
+          "TABLE"
+        ],
+        "tag": "bench",
+        "tier": 3,
+        "group": "Maintenance bench",
+        "assets": [
+          {
+            "id": "detailkit.prop.combination-spanner",
+            "weight": 1
+          },
+          {
+            "id": "detailkit.prop.workshop-cartridge",
+            "weight": 1
+          },
+          {
+            "id": "detailkit.prop.cleaning-brush",
+            "weight": 1
+          },
+          {
+            "id": "detailkit.prop.small-lidded-bin",
+            "weight": 1
+          }
+        ],
+        "count": 5,
+        "spacing": 0.023,
+        "rotation": 22,
+        "near": "bench-anchor",
+        "requires": [
+          "bench-anchor"
+        ],
+        "around": 1.25,
+        "window": [
+          0.05,
+          0.14,
+          0.94,
+          0.94
+        ]
+      },
+      {
+        "id": "restock",
+        "kind": "PROP",
+        "layer": "CLUTTER",
+        "zones": [
+          "SHELF"
+        ],
+        "tag": "reserve",
+        "tier": 3,
+        "group": "Under-bench reserve",
+        "assets": [
+          {
+            "id": "detailkit.prop.market-crate",
+            "weight": 1
+          },
+          {
+            "id": "detailkit.prop.oil-can",
+            "weight": 1
+          },
+          {
+            "id": "detailkit.prop.cable-reel",
+            "weight": 1
+          },
+          {
+            "id": "detailkit.prop.small-lidded-bin",
+            "weight": 1
+          },
+          {
+            "id": "detailkit.prop.household-jar",
+            "weight": 1
+          }
+        ],
+        "strict": true,
+        "count": 5,
+        "spacing": 0.039,
+        "rotation": 11
+      },
+      {
+        "id": "floor-cable-accessories",
+        "kind": "PROP",
+        "layer": "GROUND",
+        "zones": [
+          "GROUND",
+          "CORNER"
+        ],
+        "tag": "equipment",
+        "tier": 3,
+        "group": "Workshop containers and cable",
+        "assets": [
+          {
+            "id": "detailkit.prop.cable-reel",
+            "weight": 1
+          },
+          {
+            "id": "detailkit.prop.service-pail",
+            "weight": 1
+          },
+          {
+            "id": "detailkit.prop.workshop-cartridge",
+            "weight": 1
+          }
+        ],
+        "strict": true,
+        "count": 2,
+        "spacing": 0.045,
+        "near": "floor-equipment",
+        "requires": [
+          "floor-equipment"
+        ],
+        "around": 0.77,
+        "rotation": 12
+      },
+      {
+        "id": "workshop-stock-sign",
+        "kind": "SIGN",
+        "layer": "DECALS",
+        "zones": [
+          "WALL"
+        ],
+        "tag": "power",
+        "tier": 2,
+        "sign": "ROOM",
+        "text": "MAINTENANCE",
+        "size": 0.06,
+        "strict": true,
+        "spacing": 0.038,
+        "window": [
+          0.25,
+          0.22,
+          0.84,
+          0.92
+        ]
+      },
+      {
+        "id": "inspection-mark",
+        "kind": "DECAL",
+        "layer": "DECALS",
+        "zones": [
+          "WALL"
+        ],
+        "tag": "power",
+        "tier": 3,
+        "size": 0.21,
+        "assets": [
+          {
+            "id": "detailkit.decal.detail_workshop_inventory",
+            "weight": 1
+          },
+          {
+            "id": "detailkit.decal.detail_tested_electrical",
+            "weight": 1
+          },
+          {
+            "id": "detailkit.decal.detail_eye_protection",
+            "weight": 1
+          }
+        ],
+        "strict": true,
+        "count": 3,
+        "spacing": 0.038,
+        "rotation": 3,
+        "window": [
+          0.12,
+          0.14,
+          0.92,
+          0.9
+        ]
+      },
+      {
+        "id": "inspection-notebook",
+        "kind": "PROP",
+        "layer": "CLUTTER",
+        "zones": [
+          "TABLE"
+        ],
+        "tag": "inspection",
+        "strict": true,
+        "tier": 3,
+        "group": "Maintenance inspection station",
+        "layout": "GRID",
+        "spacing": 0.043,
+        "assets": [
+          {
+            "id": "detailkit.prop.open-notebook",
+            "weight": 1
+          }
+        ]
+      },
+      {
+        "id": "inspection-tools",
+        "kind": "PROP",
+        "layer": "CLUTTER",
+        "zones": [
+          "TABLE"
+        ],
+        "tag": "inspection",
+        "strict": true,
+        "tier": 3,
+        "group": "Maintenance inspection station",
+        "count": 2,
+        "spacing": 0.023,
+        "near": "inspection-notebook",
+        "requires": [
+          "inspection-notebook"
+        ],
+        "around": 0.56,
+        "assets": [
+          {
+            "id": "detailkit.prop.combination-spanner",
+            "weight": 2
+          },
+          {
+            "id": "detailkit.prop.small-lidded-bin",
+            "weight": 1
+          }
+        ]
+      }
+    ],
+    "dependencies": [
+      "detailkit.collection.industrial-workshops",
+      "detailkit.prop.red-toolbox",
+      "detailkit.prop.equipment-case",
+      "detailkit.prop.oil-can",
+      "detailkit.prop.combination-spanner",
+      "detailkit.prop.steel-drum",
+      "detailkit.prop.portable-gas-bottle",
+      "detailkit.prop.cable-reel",
+      "detailkit.decal.oil_stain"
+    ],
+    "notes": [
+      "Oil stains are projected decals. The preset leaves the bench and floor materials as authored."
+    ]
+  },
+  {
+    "version": 1,
+    "id": "detailkit.environment.abandoned-interior",
+    "name": "Abandoned Interior",
+    "description": "Localized rubble, paper and old surface marks with sparse utility remnants.",
+    "defaults": {
+      "seed": 101,
+      "cleanliness": 0.13,
+      "organization": 0.22,
+      "clustering": 0.81,
+      "spacing": 0.05
+    },
+    "rules": [
+      {
+        "id": "rubble-clusters",
+        "layer": "GROUND",
+        "kind": "PROP",
+        "zones": [
+          "GROUND",
+          "CORNER",
+          "EDGE"
+        ],
+        "assets": [
+          {
+            "id": "detailkit.prop.brick-chips",
+            "weight": 3
+          },
+          {
+            "id": "detailkit.prop.broken-brick",
+            "weight": 2
+          },
+          {
+            "id": "detailkit.prop.crumpled-paper",
+            "weight": 1
+          },
+          {
+            "id": "detailkit.prop.crushed-can",
+            "weight": 1
+          },
+          {
+            "id": "detailkit.prop.flattened-sack",
+            "weight": 1
+          },
+          {
+            "id": "detailkit.prop.granite-gravel",
+            "weight": 1
+          }
+        ],
+        "count": 12,
+        "spacing": 0.066,
+        "scale": [
+          0.81,
+          1.17
+        ],
+        "rotation": 180,
+        "layout": "CLUSTER",
+        "grime": 0.94,
+        "tier": 2
+      },
+      {
+        "id": "old-access",
+        "layer": "UTILITY",
+        "kind": "PART",
+        "zones": [
+          "WALL"
+        ],
+        "generator": "ACCESS_PANEL",
+        "window": [
+          0.08,
+          0.29,
+          0.69,
+          0.77
+        ],
+        "options": {
+          "style": "FLUSH"
+        },
+        "count": 1,
+        "spacing": 0.18,
+        "tier": 1
+      },
+      {
+        "id": "idle-pipe",
+        "layer": "LINES",
+        "kind": "ROUTE",
+        "zones": [
+          "UTILITY",
+          "EDGE",
+          "CEILING"
+        ],
+        "generator": "PIPE",
+        "tag": "pipe",
+        "strict": true,
+        "options": {
+          "diameter": 0.058,
+          "brackets": true,
+          "bracket_spacing": 1.3,
+          "mount_distance": 0.09,
+          "connectors": false
+        },
+        "offset": 0,
+        "spacing": 0.07,
+        "tier": 1
+      },
+      {
+        "id": "cracks-and-stains",
+        "layer": "DECALS",
+        "kind": "DECAL",
+        "zones": [
+          "WALL",
+          "GROUND"
+        ],
+        "assets": [
+          {
+            "id": "detailkit.decal.concrete_crack",
+            "weight": 3
+          },
+          {
+            "id": "detailkit.decal.oil_stain",
+            "weight": 2
+          },
+          {
+            "id": "detailkit.decal.work_boot",
+            "weight": 1
+          }
+        ],
+        "count": 4,
+        "size": 0.52,
+        "spacing": 0.1,
+        "grime": 0.89,
+        "rotation": 21,
+        "tier": 2
+      },
+      {
+        "id": "small-debris-at-rubble",
+        "kind": "PROP",
+        "layer": "GROUND",
+        "zones": [
+          "GROUND",
+          "CORNER",
+          "EDGE"
+        ],
+        "tier": 3,
+        "near": "rubble-clusters",
+        "requires": [
+          "rubble-clusters"
+        ],
+        "around": 0.58,
+        "count": 3,
+        "spacing": 0.036,
+        "rotation": 17,
+        "group": "Small debris at rubble",
+        "assets": [
+          {
+            "id": "detailkit.prop.brick-chips",
+            "weight": 1
+          },
+          {
+            "id": "detailkit.prop.crumpled-paper",
+            "weight": 1
+          },
+          {
+            "id": "detailkit.prop.granite-gravel",
+            "weight": 1
+          }
+        ]
+      }
+    ],
+    "dependencies": [
+      "detailkit.prop.brick-chips",
+      "detailkit.prop.broken-brick",
+      "detailkit.prop.crumpled-paper",
+      "detailkit.prop.crushed-can",
+      "detailkit.prop.flattened-sack",
+      "detailkit.prop.granite-gravel",
+      "detailkit.decal.concrete_crack",
+      "detailkit.decal.oil_stain",
+      "detailkit.decal.work_boot"
+    ],
+    "notes": [
+      "Surface damage uses projected artwork. The preset does not change the structure or apply material weathering."
+    ]
+  },
+  {
+    "version": 1,
+    "id": "detailkit.environment.urban-street",
+    "name": "Urban Street",
+    "description": "Curbside street furniture, sparse litter, drainage, road markings and signed utility runs.",
+    "defaults": {
+      "seed": 120,
+      "cleanliness": 0.39,
+      "organization": 0.56,
+      "clustering": 0.72
+    },
+    "rules": [
+      {
+        "id": "street-furniture",
+        "layer": "GROUND",
+        "kind": "PROP",
+        "zones": [
+          "GROUND",
+          "CORNER",
+          "EDGE"
+        ],
+        "assets": [
+          {
+            "id": "detailkit.prop.street-litter-bin",
+            "weight": 3
+          },
+          {
+            "id": "detailkit.prop.wheelie-bin",
+            "weight": 1.8
+          },
+          {
+            "id": "detailkit.prop.street-planter",
+            "weight": 1.5
+          },
+          {
+            "id": "detailkit.prop.tied-refuse",
+            "weight": 1
+          }
+        ],
+        "count": 3,
+        "spacing": 0.21,
+        "scale": [
+          0.9,
+          1.08
+        ],
+        "rotation": 12,
+        "layout": "EDGE",
+        "window": [
+          0.03,
+          0.1,
+          0.94,
+          0.9
+        ],
+        "tier": 2
+      },
+      {
+        "id": "litter",
+        "layer": "GROUND",
+        "kind": "PROP",
+        "zones": [
+          "GROUND",
+          "CORNER",
+          "EDGE"
+        ],
+        "assets": [
+          {
+            "id": "detailkit.collection.street-clutter",
+            "weight": 3
+          },
+          {
+            "id": "detailkit.prop.glass-soda-bottle",
+            "weight": 1
+          }
+        ],
+        "count": 9,
+        "spacing": 0.09,
+        "scale": [
+          0.9,
+          1.08
+        ],
+        "rotation": 175,
+        "layout": "CLUSTER",
+        "grime": 0.86,
+        "tier": 2
+      },
+      {
+        "id": "manhole",
+        "layer": "GROUND",
+        "kind": "PART",
+        "zones": [
+          "GROUND"
+        ],
+        "generator": "MANHOLE",
+        "window": [
+          0.3,
+          0.17,
+          0.87,
+          0.86
+        ],
+        "options": {
+          "width": 0.51,
+          "depth": 0.065
+        },
+        "count": 1,
+        "spacing": 0.18,
+        "tier": 1
+      },
+      {
+        "id": "curb-grate",
+        "layer": "GROUND",
+        "kind": "PART",
+        "zones": [
+          "GROUND",
+          "EDGE"
+        ],
+        "generator": "DRAIN_GRATE",
+        "window": [
+          0.04,
+          0.03,
+          0.49,
+          0.36
+        ],
+        "options": {
+          "width": 0.23,
+          "height": 0.42,
+          "depth": 0.028
+        },
+        "count": 1,
+        "spacing": 0.18,
+        "tier": 1
+      },
+      {
+        "id": "posters",
+        "layer": "DECALS",
+        "kind": "DECAL",
+        "zones": [
+          "WALL"
+        ],
+        "assets": [
+          {
+            "id": "detailkit.decal.northline_poster",
+            "weight": 3
+          },
+          {
+            "id": "detailkit.decal.cycle_sticker",
+            "weight": 1
+          },
+          {
+            "id": "detailkit.decal.shift_graffiti",
+            "weight": 1
+          }
+        ],
+        "count": 3,
+        "size": 0.46,
+        "spacing": 0.1,
+        "window": [
+          0.1,
+          0.24,
+          0.93,
+          0.76
+        ],
+        "grime": 0.28,
+        "rotation": 8,
+        "tier": 2
+      },
+      {
+        "id": "road-marking",
+        "layer": "DECALS",
+        "kind": "DECAL",
+        "zones": [
+          "GROUND"
+        ],
+        "assets": [
+          {
+            "id": "detailkit.decal.service_arrow",
+            "weight": 1
+          }
+        ],
+        "count": 2,
+        "size": 0.91,
+        "spacing": 0.1,
+        "tag": "markings",
+        "rotation": 0,
+        "tier": 2
+      },
+      {
+        "id": "street-cables",
+        "layer": "LINES",
+        "kind": "ROUTE",
+        "zones": [
+          "UTILITY",
+          "EDGE",
+          "CEILING"
+        ],
+        "generator": "CABLE",
+        "tag": "cable",
+        "strict": true,
+        "options": {
+          "diameter": 0.026,
+          "count": 4,
+          "sag": 0.22,
+          "spacing": 0.049,
+          "hardware": true
+        },
+        "offset": 0,
+        "spacing": 0.07,
+        "tier": 1
+      },
+      {
+        "id": "small-detail-at-street-furniture",
+        "kind": "PROP",
+        "layer": "GROUND",
+        "zones": [
+          "GROUND",
+          "CORNER",
+          "EDGE"
+        ],
+        "tier": 3,
+        "near": "street-furniture",
+        "requires": [
+          "street-furniture"
+        ],
+        "around": 0.66,
+        "count": 3,
+        "spacing": 0.036,
+        "rotation": 17,
+        "group": "Small detail at street furniture",
+        "assets": [
+          {
+            "id": "detailkit.prop.leaf-cluster",
+            "weight": 1
+          },
+          {
+            "id": "detailkit.prop.soda-can",
+            "weight": 1
+          },
+          {
+            "id": "detailkit.prop.folded-wrapper",
+            "weight": 1
+          }
+        ]
+      }
+    ],
+    "dependencies": [
+      "detailkit.prop.street-litter-bin",
+      "detailkit.prop.wheelie-bin",
+      "detailkit.prop.street-planter",
+      "detailkit.prop.tied-refuse",
+      "detailkit.collection.street-clutter",
+      "detailkit.prop.glass-soda-bottle",
+      "detailkit.decal.northline_poster",
+      "detailkit.decal.cycle_sticker",
+      "detailkit.decal.shift_graffiti",
+      "detailkit.decal.service_arrow"
+    ],
+    "notes": [
+      "Manholes and grates are surface-seated by default. Use the existing drainage recess tool if a flush installation is needed."
+    ]
+  }
+]

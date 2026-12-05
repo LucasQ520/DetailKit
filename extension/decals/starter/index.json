@@ -1,0 +1,471 @@
+[
+  {
+    "file": "northline_poster.png",
+    "name": "Northline Film Club",
+    "category": "Posters",
+    "tags": "paper urban film event"
+  },
+  {
+    "file": "cycle_sticker.png",
+    "name": "Cycle Shop 07",
+    "category": "Stickers",
+    "tags": "round vinyl shop bicycle"
+  },
+  {
+    "file": "hot_oil_warning.png",
+    "name": "Hot Oil Warning",
+    "category": "Signs",
+    "tags": "caution industrial barrel"
+  },
+  {
+    "file": "shift_graffiti.png",
+    "name": "SHIFT Stencil",
+    "category": "Graffiti",
+    "tags": "spray paint stencil street"
+  },
+  {
+    "file": "oil_stain.png",
+    "name": "Oil Runoff",
+    "category": "Dirt and Stains",
+    "tags": "oil floor damp dirt"
+  },
+  {
+    "file": "concrete_crack.png",
+    "name": "Concrete Crack",
+    "category": "Cracks and Damage",
+    "tags": "concrete fracture floor damage"
+  },
+  {
+    "file": "service_arrow.png",
+    "name": "Service Lane Arrow",
+    "category": "Road and Floor Markings",
+    "tags": "pavement arrow traffic"
+  },
+  {
+    "file": "work_boot.png",
+    "name": "Work Boot Print",
+    "category": "Footprints",
+    "tags": "boot foot dirt floor"
+  },
+  {
+    "file": "control_plate.png",
+    "name": "Control Panel 04",
+    "category": "Signs",
+    "tags": "PBR normal roughness metallic emission mask",
+    "maps": {
+      "mask": "panel_mask.png",
+      "normal": "panel_normal.png",
+      "roughness_map": "panel_roughness_map.png",
+      "metallic_map": "panel_metallic_map.png",
+      "emission_map": "panel_emission_map.png"
+    }
+  },
+  {
+    "file": "detail_riverside_market.png",
+    "name": "Riverside Market",
+    "category": "Posters",
+    "tags": "paper print market",
+    "refinement": true,
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "detail_evening_tram.png",
+    "name": "Evening Tram",
+    "category": "Posters",
+    "tags": "paper print transit",
+    "refinement": true,
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "detail_canal_bridge_survey.png",
+    "name": "Canal Bridge Survey",
+    "category": "Posters",
+    "tags": "paper print bridge",
+    "refinement": true,
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "detail_back_room_sessions.png",
+    "name": "Back Room Sessions",
+    "category": "Posters",
+    "tags": "paper print show",
+    "refinement": true,
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "detail_district_works_notice.png",
+    "name": "District Works Notice",
+    "category": "Posters",
+    "tags": "paper print notice",
+    "refinement": true,
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "detail_night_projection.png",
+    "name": "Night Projection",
+    "category": "Posters",
+    "tags": "paper print film",
+    "refinement": true,
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "detail_camera_monitored.png",
+    "name": "Camera Monitored",
+    "category": "Stickers",
+    "tags": "adhesive label eye",
+    "refinement": true,
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "detail_cold_chain_verified.png",
+    "name": "Cold Chain Verified",
+    "category": "Stickers",
+    "tags": "adhesive label drop",
+    "refinement": true,
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "detail_tested_electrical.png",
+    "name": "Tested Electrical",
+    "category": "Stickers",
+    "tags": "adhesive label bolt",
+    "refinement": true,
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "detail_workshop_inventory.png",
+    "name": "Workshop Inventory",
+    "category": "Stickers",
+    "tags": "adhesive label hand",
+    "refinement": true,
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "detail_fan_service_club.png",
+    "name": "Fan Service Club",
+    "category": "Stickers",
+    "tags": "adhesive label fan",
+    "refinement": true,
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "detail_high_voltage.png",
+    "name": "High Voltage",
+    "category": "Warning Signs",
+    "tags": "safety caution bolt",
+    "refinement": true,
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "detail_moving_fan.png",
+    "name": "Moving Fan",
+    "category": "Warning Signs",
+    "tags": "safety caution fan",
+    "refinement": true,
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "detail_hot_surface.png",
+    "name": "Hot Surface",
+    "category": "Warning Signs",
+    "tags": "safety caution hand",
+    "refinement": true,
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "detail_flammable_storage.png",
+    "name": "Flammable Storage",
+    "category": "Warning Signs",
+    "tags": "safety caution flame",
+    "refinement": true,
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "detail_eye_protection.png",
+    "name": "Eye Protection",
+    "category": "Warning Signs",
+    "tags": "safety caution eye",
+    "refinement": true,
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "detail_wet_floor.png",
+    "name": "Wet Floor",
+    "category": "Warning Signs",
+    "tags": "safety caution drop",
+    "refinement": true,
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "detail_emergency_shutoff.png",
+    "name": "Emergency Shutoff",
+    "category": "Warning Signs",
+    "tags": "safety caution bang",
+    "refinement": true,
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "detail_condenser_a3.png",
+    "name": "Condenser A3",
+    "category": "Equipment Labels",
+    "tags": "utility service plate fan",
+    "refinement": true,
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "detail_water_isolation.png",
+    "name": "Water Isolation",
+    "category": "Equipment Labels",
+    "tags": "utility service plate drop",
+    "refinement": true,
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "detail_distribution_db2.png",
+    "name": "Distribution DB2",
+    "category": "Equipment Labels",
+    "tags": "utility service plate bolt",
+    "refinement": true,
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "detail_exhaust_ef07.png",
+    "name": "Exhaust EF07",
+    "category": "Equipment Labels",
+    "tags": "utility service plate fan",
+    "refinement": true,
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "detail_gas_main_g1.png",
+    "name": "Gas Main G1",
+    "category": "Equipment Labels",
+    "tags": "utility service plate flame",
+    "refinement": true,
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "detail_lift_control_l2.png",
+    "name": "Lift Control L2",
+    "category": "Equipment Labels",
+    "tags": "utility service plate hand",
+    "refinement": true,
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "detail_pump_return_p2.png",
+    "name": "Pump Return P2",
+    "category": "Equipment Labels",
+    "tags": "utility service plate drop",
+    "refinement": true,
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "detail_side_yard_tag.png",
+    "name": "Side Yard Tag",
+    "category": "Graffiti",
+    "tags": "urban spray lettering",
+    "refinement": true,
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "detail_no_reply_pasteup.png",
+    "name": "No Reply Pasteup",
+    "category": "Graffiti",
+    "tags": "urban spray lettering",
+    "refinement": true,
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "detail_night_run_tag.png",
+    "name": "Night Run Tag",
+    "category": "Graffiti",
+    "tags": "urban spray lettering",
+    "refinement": true,
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "detail_vault_mark.png",
+    "name": "Vault Mark",
+    "category": "Graffiti",
+    "tags": "urban spray lettering",
+    "refinement": true,
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "detail_rust_drips.png",
+    "name": "Rust Drips",
+    "category": "Dirt and Stains",
+    "tags": "surface weathering rust",
+    "refinement": true,
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "detail_damp_seep.png",
+    "name": "Damp Seep",
+    "category": "Dirt and Stains",
+    "tags": "surface weathering seep",
+    "refinement": true,
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "detail_wall_runoff.png",
+    "name": "Wall Runoff",
+    "category": "Dirt and Stains",
+    "tags": "surface weathering runoff",
+    "refinement": true,
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "detail_lime_bloom.png",
+    "name": "Lime Bloom",
+    "category": "Dirt and Stains",
+    "tags": "surface weathering lime",
+    "refinement": true,
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "detail_vent_soot.png",
+    "name": "Vent Soot",
+    "category": "Dirt and Stains",
+    "tags": "surface weathering soot",
+    "refinement": true,
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "detail_rubber_scuffs.png",
+    "name": "Rubber Scuffs",
+    "category": "Dirt and Stains",
+    "tags": "surface weathering scuff",
+    "refinement": true,
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "detail_moss_at_base.png",
+    "name": "Moss at Base",
+    "category": "Dirt and Stains",
+    "tags": "surface weathering moss",
+    "refinement": true,
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "detail_impact_pitting.png",
+    "name": "Impact Pitting",
+    "category": "Cracks and Damage",
+    "tags": "surface break impact",
+    "refinement": true,
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "detail_concrete_spall.png",
+    "name": "Concrete Spall",
+    "category": "Cracks and Damage",
+    "tags": "surface break spall",
+    "refinement": true,
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "detail_opened_joint.png",
+    "name": "Opened Joint",
+    "category": "Cracks and Damage",
+    "tags": "surface break seam",
+    "refinement": true,
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "detail_plaster_crazing.png",
+    "name": "Plaster Crazing",
+    "category": "Cracks and Damage",
+    "tags": "surface break crazing",
+    "refinement": true,
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "detail_chipped_edge_fracture.png",
+    "name": "Chipped Edge Fracture",
+    "category": "Cracks and Damage",
+    "tags": "surface break edge",
+    "refinement": true,
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "detail_asphalt_branch_crack.png",
+    "name": "Asphalt Branch Crack",
+    "category": "Cracks and Damage",
+    "tags": "surface break asphalt",
+    "refinement": true,
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "detail_pedestrian_crossing.png",
+    "name": "Pedestrian Crossing",
+    "category": "Road and Floor Markings",
+    "tags": "traffic ground paint cross",
+    "refinement": true,
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "detail_parking_bay_b12.png",
+    "name": "Parking Bay B12",
+    "category": "Road and Floor Markings",
+    "tags": "traffic ground paint number",
+    "refinement": true,
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "detail_keep_clear_walkway.png",
+    "name": "Keep Clear Walkway",
+    "category": "Road and Floor Markings",
+    "tags": "traffic ground paint walk",
+    "refinement": true,
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "detail_two_direction_arrow.png",
+    "name": "Two Direction Arrow",
+    "category": "Road and Floor Markings",
+    "tags": "traffic ground paint tee",
+    "refinement": true,
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "detail_loading_bay_outline.png",
+    "name": "Loading Bay Outline",
+    "category": "Road and Floor Markings",
+    "tags": "traffic ground paint bay",
+    "refinement": true,
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "detail_hazard_edge_stripes.png",
+    "name": "Hazard Edge Stripes",
+    "category": "Road and Floor Markings",
+    "tags": "traffic ground paint stripe",
+    "refinement": true,
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "detail_hiking_lug_print.png",
+    "name": "Hiking Lug Print",
+    "category": "Footprints",
+    "tags": "floor tread shoe hiking",
+    "refinement": true,
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "detail_wet_sole_print.png",
+    "name": "Wet Sole Print",
+    "category": "Footprints",
+    "tags": "floor tread shoe wet",
+    "refinement": true,
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "detail_workshop_sole_print.png",
+    "name": "Workshop Sole Print",
+    "category": "Footprints",
+    "tags": "floor tread shoe shop",
+    "refinement": true,
+    "license": "CC0-1.0"
+  }
+]

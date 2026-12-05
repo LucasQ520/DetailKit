@@ -1,0 +1,8 @@
+VERSION 1
+09baaad1-c5da-50f9-93a4-f0599068aa3a:DetailKit/Storage and Packaging:Storage and Packaging
+e1b520ea-dbbb-526d-b27e-f5d03d967395:DetailKit/Kitchen and Dining:Kitchen and Dining
+9351e30b-ffe9-5aea-b2c8-825b195628ac:DetailKit/Urban and Street:Urban and Street
+f77a551e-9ee4-5028-b986-96f4c597898a:DetailKit/Industrial:Industrial
+0694508f-4b6d-59ef-b873-fcd506897c01:DetailKit/Residential:Residential
+4050e22c-8c56-58cc-bd8e-de5b2f20e08c:DetailKit/Small Clutter:Small Clutter
+9e4a2471-a5ad-53b6-ba95-0b1206b7fa83:DetailKit/Materials:Materials
