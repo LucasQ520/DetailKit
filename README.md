@@ -22,6 +22,24 @@ The starter assets are designed primarily for stylized and low-poly environments
 
 Open the [density demo](demos/DetailKit-Density-Review.blend) and choose a **Before** scene. Go to **Environment**, choose **Medium**, then use **Preview** and **Generate**. The demo already has approved surfaces and keep-clear zones. Change the density and use **Regenerate** to compare the results.
 
+## Examples
+
+Before → After in each pair. The base scene, camera, and lighting stay the same. Select an image to view it full size.
+
+| Japanese alley | Industrial facility |
+| --- | --- |
+| [![Japanese alley, before and after DetailKit](media/examples/japanese-alley.webp)](media/examples/japanese-alley.webp) | [![Industrial facility, before and after DetailKit](media/examples/industrial-facility.webp)](media/examples/industrial-facility.webp) |
+
+| Commercial kitchen | Warehouse |
+| --- | --- |
+| [![Commercial kitchen, before and after DetailKit](media/examples/commercial-kitchen.webp)](media/examples/commercial-kitchen.webp) | [![Warehouse, before and after DetailKit](media/examples/warehouse.webp)](media/examples/warehouse.webp) |
+
+### Blender workflow
+
+Preview approved areas, generate the details, then change density and regenerate.
+
+![DetailKit’s Environment workflow in Blender](media/examples/environment-workflow.gif)
+
 ## Tools
 
 | Section | What to try |
